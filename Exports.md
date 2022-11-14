@@ -35,7 +35,7 @@ An object that maps a 2 char country code to its official 3 char currency code.
 
 #### Defined in
 
-[data/currencies.ts:22](https://github.com/sumup-oss/intl-js/blob/d16f0ed/src/data/currencies.ts#L22)
+[data/currencies.ts:22](https://github.com/sumup-oss/intl-js/blob/3356135/src/data/currencies.ts#L22)
 
 ___
 
@@ -48,7 +48,7 @@ are supported by the runtime.
 
 #### Defined in
 
-[lib/number-format/intl.ts:24](https://github.com/sumup-oss/intl-js/blob/d16f0ed/src/lib/number-format/intl.ts#L24)
+[lib/number-format/intl.ts:24](https://github.com/sumup-oss/intl-js/blob/3356135/src/lib/number-format/intl.ts#L24)
 
 ___
 
@@ -61,7 +61,7 @@ Whether the `Intl`, `Intl.NumberFormat`, and
 
 #### Defined in
 
-[lib/number-format/intl.ts:38](https://github.com/sumup-oss/intl-js/blob/d16f0ed/src/lib/number-format/intl.ts#L38)
+[lib/number-format/intl.ts:38](https://github.com/sumup-oss/intl-js/blob/3356135/src/lib/number-format/intl.ts#L38)
 
 ## Number Functions
 
@@ -101,7 +101,7 @@ formatNumber(16, 'en-GB', {
 
 #### Defined in
 
-[lib/number-format/index.ts:63](https://github.com/sumup-oss/intl-js/blob/d16f0ed/src/lib/number-format/index.ts#L63)
+[lib/number-format/index.ts:63](https://github.com/sumup-oss/intl-js/blob/3356135/src/lib/number-format/index.ts#L63)
 
 ___
 
@@ -161,7 +161,7 @@ formatNumberToParts(16, 'en-GB', {
 
 #### Defined in
 
-[lib/number-format/index.ts:150](https://github.com/sumup-oss/intl-js/blob/d16f0ed/src/lib/number-format/index.ts#L150)
+[lib/number-format/index.ts:150](https://github.com/sumup-oss/intl-js/blob/3356135/src/lib/number-format/index.ts#L150)
 
 ___
 
@@ -237,7 +237,7 @@ resolveNumberFormat('en-GB', {
 
 #### Defined in
 
-[lib/number-format/index.ts:283](https://github.com/sumup-oss/intl-js/blob/d16f0ed/src/lib/number-format/index.ts#L283)
+[lib/number-format/index.ts:283](https://github.com/sumup-oss/intl-js/blob/3356135/src/lib/number-format/index.ts#L283)
 
 ___
 
@@ -275,7 +275,7 @@ formatCurrency(16, 'en-GB', null, { currencyDisplay: 'name' }); // '16.00 Britis
 
 #### Defined in
 
-[lib/number-format/index.ts:88](https://github.com/sumup-oss/intl-js/blob/d16f0ed/src/lib/number-format/index.ts#L88)
+[lib/number-format/index.ts:88](https://github.com/sumup-oss/intl-js/blob/3356135/src/lib/number-format/index.ts#L88)
 
 ___
 
@@ -334,7 +334,7 @@ formatCurrencyToParts(16, 'en-GB', null, { currencyDisplay: 'name' });
 
 #### Defined in
 
-[lib/number-format/index.ts:201](https://github.com/sumup-oss/intl-js/blob/d16f0ed/src/lib/number-format/index.ts#L201)
+[lib/number-format/index.ts:201](https://github.com/sumup-oss/intl-js/blob/3356135/src/lib/number-format/index.ts#L201)
 
 ___
 
@@ -415,4 +415,4 @@ resolveCurrencyFormat('en-GB', { currencyDisplay: 'name' });
 
 #### Defined in
 
-[lib/number-format/index.ts:356](https://github.com/sumup-oss/intl-js/blob/d16f0ed/src/lib/number-format/index.ts#L356)
+[lib/number-format/index.ts:356](https://github.com/sumup-oss/intl-js/blob/3356135/src/lib/number-format/index.ts#L356)
