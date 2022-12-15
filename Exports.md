@@ -5,6 +5,8 @@
 ### Variables
 
 - [CURRENCIES](../wiki/Exports#currencies)
+- [isDateTimeFormatSupported](../wiki/Exports#isdatetimeformatsupported)
+- [isDateTimeFormatToPartsSupported](../wiki/Exports#isdatetimeformattopartssupported)
 - [isNumberFormatSupported](../wiki/Exports#isnumberformatsupported)
 - [isNumberFormatToPartsSupported](../wiki/Exports#isnumberformattopartssupported)
 
@@ -19,6 +21,14 @@
 - [formatCurrency](../wiki/Exports#formatcurrency)
 - [formatCurrencyToParts](../wiki/Exports#formatcurrencytoparts)
 - [resolveCurrencyFormat](../wiki/Exports#resolvecurrencyformat)
+
+### Date &amp; Time Functions
+
+- [formatDateTime](../wiki/Exports#formatdatetime)
+- [formatDate](../wiki/Exports#formatdate)
+- [formatTime](../wiki/Exports#formattime)
+- [formatDateTimeToParts](../wiki/Exports#formatdatetimetoparts)
+- [resolveDateTimeFormat](../wiki/Exports#resolvedatetimeformat)
 
 ## Variables
 
@@ -35,7 +45,33 @@ An object that maps a 2 char country code to its official 3 char currency code.
 
 #### Defined in
 
-[data/currencies.ts:22](https://github.com/sumup-oss/intl-js/blob/abc61ce/src/data/currencies.ts#L22)
+[data/currencies.ts:22](https://github.com/sumup-oss/intl-js/blob/f3932b6/src/data/currencies.ts#L22)
+
+___
+
+### isDateTimeFormatSupported
+
+• `Const` **isDateTimeFormatSupported**: `boolean`
+
+Whether the `Intl` and `Intl.DateTimeFormat` APIs
+are supported by the runtime.
+
+#### Defined in
+
+[lib/date-time-format/intl.ts:24](https://github.com/sumup-oss/intl-js/blob/f3932b6/src/lib/date-time-format/intl.ts#L24)
+
+___
+
+### isDateTimeFormatToPartsSupported
+
+• `Const` **isDateTimeFormatToPartsSupported**: `boolean`
+
+Whether the `Intl`, `Intl.DateTimeFormat`, and
+`Intl.DateTimeFormat.formatToParts` APIs are supported by the runtime.
+
+#### Defined in
+
+[lib/date-time-format/intl.ts:38](https://github.com/sumup-oss/intl-js/blob/f3932b6/src/lib/date-time-format/intl.ts#L38)
 
 ___
 
@@ -48,7 +84,7 @@ are supported by the runtime.
 
 #### Defined in
 
-[lib/number-format/intl.ts:24](https://github.com/sumup-oss/intl-js/blob/abc61ce/src/lib/number-format/intl.ts#L24)
+[lib/number-format/intl.ts:24](https://github.com/sumup-oss/intl-js/blob/f3932b6/src/lib/number-format/intl.ts#L24)
 
 ___
 
@@ -61,7 +97,7 @@ Whether the `Intl`, `Intl.NumberFormat`, and
 
 #### Defined in
 
-[lib/number-format/intl.ts:38](https://github.com/sumup-oss/intl-js/blob/abc61ce/src/lib/number-format/intl.ts#L38)
+[lib/number-format/intl.ts:38](https://github.com/sumup-oss/intl-js/blob/f3932b6/src/lib/number-format/intl.ts#L38)
 
 ## Number Functions
 
@@ -87,6 +123,11 @@ formatNumber(16, 'en-GB', {
 }); // 16 litres
 ```
 
+**`Remarks`**
+
+In runtimes that don't support the `Intl.NumberFormat` API, the number is
+formatted using the `Number.toLocaleString` API.
+
 #### Parameters
 
 | Name | Type |
@@ -101,7 +142,7 @@ formatNumber(16, 'en-GB', {
 
 #### Defined in
 
-[lib/number-format/index.ts:63](https://github.com/sumup-oss/intl-js/blob/abc61ce/src/lib/number-format/index.ts#L63)
+[lib/number-format/index.ts:67](https://github.com/sumup-oss/intl-js/blob/f3932b6/src/lib/number-format/index.ts#L67)
 
 ___
 
@@ -147,6 +188,11 @@ formatNumberToParts(16, 'en-GB', {
 // ]
 ```
 
+**`Remarks`**
+
+In runtimes that don't support the `Intl.NumberFormat.formatToParts` API,
+the number is localized and returned as a single integer part.
+
 #### Parameters
 
 | Name | Type |
@@ -161,7 +207,7 @@ formatNumberToParts(16, 'en-GB', {
 
 #### Defined in
 
-[lib/number-format/index.ts:150](https://github.com/sumup-oss/intl-js/blob/abc61ce/src/lib/number-format/index.ts#L150)
+[lib/number-format/index.ts:162](https://github.com/sumup-oss/intl-js/blob/f3932b6/src/lib/number-format/index.ts#L162)
 
 ___
 
@@ -224,6 +270,14 @@ resolveNumberFormat('en-GB', {
 // }
 ```
 
+**`Remarks`**
+
+For convenience, `groupDelimiter` and`decimalDelimiter` are returned in
+ addition to the `Intl.ResolvedNumberFormatOptions`.
+
+In runtimes that don't support the `Intl.NumberFormat.resolvedOptions' API,
+`null` is returned.
+
 #### Parameters
 
 | Name | Type |
@@ -237,7 +291,7 @@ resolveNumberFormat('en-GB', {
 
 #### Defined in
 
-[lib/number-format/index.ts:283](https://github.com/sumup-oss/intl-js/blob/abc61ce/src/lib/number-format/index.ts#L283)
+[lib/number-format/index.ts:306](https://github.com/sumup-oss/intl-js/blob/f3932b6/src/lib/number-format/index.ts#L306)
 
 ___
 
@@ -260,6 +314,11 @@ formatCurrency(89, 'ja-JP', 'JPY'); // '￥89'
 formatCurrency(16, 'en-GB', null, { currencyDisplay: 'name' }); // '16.00 British pounds'
 ```
 
+**`Remarks`**
+
+In runtimes that don't support the `Intl.NumberFormat` API, the currency is
+formatted using the `Number.toLocaleString` API.
+
 #### Parameters
 
 | Name | Type |
@@ -275,7 +334,7 @@ formatCurrency(16, 'en-GB', null, { currencyDisplay: 'name' }); // '16.00 Britis
 
 #### Defined in
 
-[lib/number-format/index.ts:88](https://github.com/sumup-oss/intl-js/blob/abc61ce/src/lib/number-format/index.ts#L88)
+[lib/number-format/index.ts:96](https://github.com/sumup-oss/intl-js/blob/f3932b6/src/lib/number-format/index.ts#L96)
 
 ___
 
@@ -319,6 +378,11 @@ formatCurrencyToParts(16, 'en-GB', null, { currencyDisplay: 'name' });
 // ]
 ```
 
+**`Remarks`**
+
+In runtimes that don't support the `Intl.NumberFormat.formatToParts` API,
+the currency is localized and returned as a single integer part.
+
 #### Parameters
 
 | Name | Type |
@@ -334,7 +398,7 @@ formatCurrencyToParts(16, 'en-GB', null, { currencyDisplay: 'name' });
 
 #### Defined in
 
-[lib/number-format/index.ts:201](https://github.com/sumup-oss/intl-js/blob/abc61ce/src/lib/number-format/index.ts#L201)
+[lib/number-format/index.ts:217](https://github.com/sumup-oss/intl-js/blob/f3932b6/src/lib/number-format/index.ts#L217)
 
 ___
 
@@ -402,6 +466,15 @@ resolveCurrencyFormat('en-GB', { currencyDisplay: 'name' });
 // }
 ```
 
+**`Remarks`**
+
+For convenience, `groupDelimiter`,`decimalDelimiter`, `currencySymbol`, and
+`currencyPosition` are returned in addition to the
+`Intl.ResolvedNumberFormatOptions`.
+
+In runtimes that don't support the `Intl.NumberFormat.resolvedOptions' API,
+`null` is returned.
+
 #### Parameters
 
 | Name | Type |
@@ -416,4 +489,287 @@ resolveCurrencyFormat('en-GB', { currencyDisplay: 'name' });
 
 #### Defined in
 
-[lib/number-format/index.ts:356](https://github.com/sumup-oss/intl-js/blob/abc61ce/src/lib/number-format/index.ts#L356)
+[lib/number-format/index.ts:387](https://github.com/sumup-oss/intl-js/blob/f3932b6/src/lib/number-format/index.ts#L387)
+
+___
+
+## Date &amp; Time Functions
+
+### formatDateTime
+
+▸ **formatDateTime**(`date`, `locales?`, `options?`): `string`
+
+Formats a `Date` with support for various
+[date](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/DateTimeFormat/DateTimeFormat#datestyle)
+and [time](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/DateTimeFormat/DateTimeFormat#timestyle) styles.
+
+**`Example`**
+
+```ts
+import { formatDateTime } from '@sumup/intl';
+
+formatDateTime(new Date(2000, 1, 1), 'de-DE'); // '1.2.2000'
+formatDateTime(new Date(2000, 1, 1), ['ban', 'id']); // '1/2/2000'
+formatDateTime(new Date(2000, 1, 1, 12, 30), 'en-GB', {
+  year: 'numeric',
+  month: 'short',
+  day: 'numeric',
+  hour: '2-digit',
+  minute: '2-digit',
+}); // 1 Feb 2000, 12:30
+```
+
+**`Remarks`**
+
+In runtimes that don't support the `Intl.DateTimeFormat` API, the date is
+formatted using the `Date.toLocale(Date|Time)String` API.
+
+In runtimes that don't support the `dateStyle` and `timeStyle` options, the
+styles are approximated using fallback options.
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `date` | `Date` |
+| `locales?` | `string` \| `string`[] |
+| `options?` | `DateTimeFormatOptions` |
+
+#### Returns
+
+`string`
+
+#### Defined in
+
+[lib/date-time-format/index.ts:121](https://github.com/sumup-oss/intl-js/blob/f3932b6/src/lib/date-time-format/index.ts#L121)
+
+___
+
+### formatDate
+
+▸ **formatDate**(`date`, `locales?`, `dateStyle?`): `string`
+
+Formats a `Date` with support for various
+[date styles](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/DateTimeFormat/DateTimeFormat#datestyle).
+
+**`Example`**
+
+```ts
+import { formatDate } from '@sumup/intl';
+
+const date = new Date(2000, 1, 1);
+const locale = 'en-GB';
+
+formatDate(date, locale, 'short'); // '01/02/2000'
+formatDate(date, locale, 'medium'); // '1 Feb 2000'
+formatDate(date, locale, 'long'); // '1 February 2000'
+formatDate(date, locale, 'full'); // 'Tuesday, 1 February 2000'
+```
+
+**`Remarks`**
+
+In runtimes that don't support the `Intl.DateTimeFormat` API, the date is
+formatted using the `Date.toLocale(Date|Time)String` API.
+
+In runtimes that don't support the `dateStyle` option, the styles are
+approximated using fallback options.
+
+#### Parameters
+
+| Name | Type | Default value |
+| :------ | :------ | :------ |
+| `date` | `Date` | `undefined` |
+| `locales?` | `string` \| `string`[] | `undefined` |
+| `dateStyle` | `undefined` \| ``"short"`` \| ``"long"`` \| ``"full"`` \| ``"medium"`` | `'short'` |
+
+#### Returns
+
+`string`
+
+#### Defined in
+
+[lib/date-time-format/index.ts:81](https://github.com/sumup-oss/intl-js/blob/f3932b6/src/lib/date-time-format/index.ts#L81)
+
+___
+
+### formatTime
+
+▸ **formatTime**(`date`, `locales?`, `timeStyle?`): `string`
+
+Formats a `Date` with support for various
+[time styles](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/DateTimeFormat/DateTimeFormat#datestyle).
+
+**`Example`**
+
+```ts
+import { formatTime } from '@sumup/intl';
+
+const time = new Date(2000, 1, 1, 9, 55);
+const locale = 'en-GB';
+
+formatTime(time, locale, 'short'); // '09:55'
+formatTime(time, locale, 'medium'); // '09:55:00'
+formatTime(time, locale, 'long'); // '09:55:00 CET'
+formatTime(time, locale, 'full'); // '09:55:00 Central European Standard Time'
+```
+
+**`Remarks`**
+
+In runtimes that don't support the `Intl.DateTimeFormat` API, the date is
+formatted using the `Date.toLocale(Date|Time)String` API.
+
+In runtimes that don't support the `timeStyle` option, the styles are
+approximated using fallback options.
+
+#### Parameters
+
+| Name | Type | Default value |
+| :------ | :------ | :------ |
+| `date` | `Date` | `undefined` |
+| `locales?` | `string` \| `string`[] | `undefined` |
+| `timeStyle` | `undefined` \| ``"short"`` \| ``"long"`` \| ``"full"`` \| ``"medium"`` | `'short'` |
+
+#### Returns
+
+`string`
+
+#### Defined in
+
+[lib/date-time-format/index.ts:113](https://github.com/sumup-oss/intl-js/blob/f3932b6/src/lib/date-time-format/index.ts#L113)
+
+___
+
+### formatDateTimeToParts
+
+▸ **formatDateTimeToParts**(`date`, `locales?`, `options?`): (`DateTimeFormatPart` \| { `type`: ``"date"`` ; `value`: `string`  })[]
+
+Formats a `Date` to parts with support for various
+[date](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/DateTimeFormat/DateTimeFormat#datestyle)
+and [time](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/DateTimeFormat/DateTimeFormat#timestyle) styles.
+
+**`Example`**
+
+```ts
+import { formatDateTimeToParts } from '@sumup/intl';
+
+const time = new Date(2000, 1, 1, 9, 55);
+
+formatDateTimeToParts(date, 'de-DE');
+// [
+//   { type: 'day', value: '1' },
+//   { type: 'literal', value: '.' },
+//   { type: 'month', value: '2' },
+//   { type: 'literal', value: '.' },
+//   { type: 'year', value: '2000' },
+// ]
+formatDateTimeToParts(date, ['ban', 'id']);
+// [
+//   { type: 'day', value: '1' },
+//   { type: 'literal', value: '/' },
+//   { type: 'month', value: '2' },
+//   { type: 'literal', value: '/' },
+//   { type: 'year', value: '2000' },
+// ]
+formatDateTimeToParts(date, 'en-GB', {
+  year: 'numeric',
+  month: 'short',
+  day: 'numeric',
+});
+// [
+//   ({ type: 'day', value: '1' },
+//   { type: 'literal', value: ' ' },
+//   { type: 'month', value: 'Feb' },
+//   { type: 'literal', value: ' ' },
+//   { type: 'year', value: '2000' })
+// ]
+```
+
+**`Remarks`**
+
+In runtimes that don't support the `Intl.DateTimeFormat.formatToParts` API,
+the date is localized and returned as a single string literal part.
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `date` | `Date` |
+| `locales?` | `string` \| `string`[] |
+| `options?` | `DateTimeFormatOptions` |
+
+#### Returns
+
+(`DateTimeFormatPart` \| { `type`: ``"date"`` ; `value`: `string`  })[]
+
+#### Defined in
+
+[lib/date-time-format/index.ts:210](https://github.com/sumup-oss/intl-js/blob/f3932b6/src/lib/date-time-format/index.ts#L210)
+
+___
+
+### resolveDateTimeFormat
+
+▸ **resolveDateTimeFormat**(`locales?`, `options?`): ``null`` \| `ResolvedDateTimeFormatOptions`
+
+Resolves the locale and collation options that are used to format a `Date`.
+
+**`Example`**
+
+```ts
+import { resolveDateTimeFormat } from '@sumup/intl';
+
+resolveDateTimeFormat();
+// {
+//   'locale': 'en-DE',
+//   'calendar': 'gregory',
+//   'numberingSystem': 'latn',
+//   'timeZone': 'Europe/Berlin',
+//   'year': 'numeric',
+//   'month': '2-digit',
+//   'day': '2-digit'
+// }
+resolveDateTimeFormat(['ban', 'id']);
+// {
+//   'locale': 'id',
+//   'calendar': 'gregory',
+//   'numberingSystem': 'latn',
+//   'timeZone': 'Europe/Berlin',
+//   'year': 'numeric',
+//   'month': 'numeric',
+//   'day': 'numeric'
+// }
+resolveDateTimeFormat('en-GB', {
+  year: 'numeric',
+  month: 'short',
+  day: 'numeric',
+});
+// {
+//   'locale': 'en-GB',
+//   'calendar': 'gregory',
+//   'numberingSystem': 'latn',
+//   'timeZone': 'Europe/Berlin',
+//   'year': 'numeric',
+//   'month': 'short',
+//   'day': 'numeric'
+// }
+```
+
+**`Remarks`**
+
+In runtimes that don't support the `Intl.DateTimeFormat.resolvedOptions' API,
+`null` is returned.
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `locales?` | `string` \| `string`[] |
+| `options?` | `DateTimeFormatOptions` |
+
+#### Returns
+
+``null`` \| `ResolvedDateTimeFormatOptions`
+
+#### Defined in
+
+[lib/date-time-format/index.ts:280](https://github.com/sumup-oss/intl-js/blob/f3932b6/src/lib/date-time-format/index.ts#L280)
