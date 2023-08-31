@@ -10,96 +10,21 @@
 - [isNumberFormatSupported](../wiki/Exports#isnumberformatsupported)
 - [isNumberFormatToPartsSupported](../wiki/Exports#isnumberformattopartssupported)
 
-### Number Functions
-
-- [formatNumber](../wiki/Exports#formatnumber)
-- [formatNumberToParts](../wiki/Exports#formatnumbertoparts)
-- [resolveNumberFormat](../wiki/Exports#resolvenumberformat)
-
-### Currency Functions
-
-- [formatCurrency](../wiki/Exports#formatcurrency)
-- [formatCurrencyToParts](../wiki/Exports#formatcurrencytoparts)
-- [resolveCurrencyFormat](../wiki/Exports#resolvecurrencyformat)
-
-### Date &amp; Time Functions
+### Functions
 
 - [formatDateTime](../wiki/Exports#formatdatetime)
 - [formatDate](../wiki/Exports#formatdate)
 - [formatTime](../wiki/Exports#formattime)
 - [formatDateTimeToParts](../wiki/Exports#formatdatetimetoparts)
 - [resolveDateTimeFormat](../wiki/Exports#resolvedatetimeformat)
+- [formatNumber](../wiki/Exports#formatnumber)
+- [formatCurrency](../wiki/Exports#formatcurrency)
+- [formatNumberToParts](../wiki/Exports#formatnumbertoparts)
+- [formatCurrencyToParts](../wiki/Exports#formatcurrencytoparts)
+- [resolveNumberFormat](../wiki/Exports#resolvenumberformat)
+- [resolveCurrencyFormat](../wiki/Exports#resolvecurrencyformat)
 
-## Variables
-
-### CURRENCIES
-
-• `Const` **CURRENCIES**: `Object`
-
-An object that maps a 2 char country code to its official 3 char currency code.
-[View all supported countries](https://github.com/sumup-oss/intl-js/blob/main/src/data/currencies.ts).
-
-#### Index signature
-
-▪ [country: `string`]: `Currency`
-
-#### Defined in
-
-[data/currencies.ts:22](https://github.com/sumup-oss/intl-js/blob/e855336/src/data/currencies.ts#L22)
-
-___
-
-### isDateTimeFormatSupported
-
-• `Const` **isDateTimeFormatSupported**: `boolean`
-
-Whether the `Intl` and `Intl.DateTimeFormat` APIs
-are supported by the runtime.
-
-#### Defined in
-
-[lib/date-time-format/intl.ts:24](https://github.com/sumup-oss/intl-js/blob/e855336/src/lib/date-time-format/intl.ts#L24)
-
-___
-
-### isDateTimeFormatToPartsSupported
-
-• `Const` **isDateTimeFormatToPartsSupported**: `boolean`
-
-Whether the `Intl`, `Intl.DateTimeFormat`, and
-`Intl.DateTimeFormat.formatToParts` APIs are supported by the runtime.
-
-#### Defined in
-
-[lib/date-time-format/intl.ts:38](https://github.com/sumup-oss/intl-js/blob/e855336/src/lib/date-time-format/intl.ts#L38)
-
-___
-
-### isNumberFormatSupported
-
-• `Const` **isNumberFormatSupported**: `boolean`
-
-Whether the `Intl` and `Intl.NumberFormat` APIs
-are supported by the runtime.
-
-#### Defined in
-
-[lib/number-format/intl.ts:24](https://github.com/sumup-oss/intl-js/blob/e855336/src/lib/number-format/intl.ts#L24)
-
-___
-
-### isNumberFormatToPartsSupported
-
-• `Const` **isNumberFormatToPartsSupported**: `boolean`
-
-Whether the `Intl`, `Intl.NumberFormat`, and
-`Intl.NumberFormat.formatToParts` APIs are supported by the runtime.
-
-#### Defined in
-
-[lib/number-format/intl.ts:38](https://github.com/sumup-oss/intl-js/blob/e855336/src/lib/number-format/intl.ts#L38)
-
-## Number Functions
+## Number
 
 ### formatNumber
 
@@ -108,6 +33,18 @@ Whether the `Intl`, `Intl.NumberFormat`, and
 Formats a number with support for various
 [styles, units](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/NumberFormat#Using_style_and_unit),
 and [notations](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/NumberFormat#Using_notation).
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `value` | `number` |
+| `locales?` | `string` \| `string`[] |
+| `options?` | `NumberFormatOptions` |
+
+#### Returns
+
+`string`
 
 **`Example`**
 
@@ -128,21 +65,9 @@ formatNumber(16, 'en-GB', {
 In runtimes that don't support the `Intl.NumberFormat` API, the number is
 formatted using the `Number.toLocaleString` API.
 
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `value` | `number` |
-| `locales?` | `string` \| `string`[] |
-| `options?` | `NumberFormatOptions` |
-
-#### Returns
-
-`string`
-
 #### Defined in
 
-[lib/number-format/index.ts:67](https://github.com/sumup-oss/intl-js/blob/e855336/src/lib/number-format/index.ts#L67)
+[lib/number-format/index.ts:67](https://github.com/sumup-oss/intl-js/blob/05c2cca/src/lib/number-format/index.ts#L67)
 
 ___
 
@@ -153,6 +78,18 @@ ___
 Formats a number with support for various
 [styles, units](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/NumberFormat#Using_style_and_unit),
 and [notations](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/NumberFormat#Using_notation).
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `value` | `number` |
+| `locales?` | `string` \| `string`[] |
+| `options?` | `NumberFormatOptions` |
+
+#### Returns
+
+`NumberFormatPart`[]
 
 **`Example`**
 
@@ -193,21 +130,9 @@ formatNumberToParts(16, 'en-GB', {
 In runtimes that don't support the `Intl.NumberFormat.formatToParts` API,
 the number is localized and returned as a single integer part.
 
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `value` | `number` |
-| `locales?` | `string` \| `string`[] |
-| `options?` | `NumberFormatOptions` |
-
-#### Returns
-
-`NumberFormatPart`[]
-
 #### Defined in
 
-[lib/number-format/index.ts:162](https://github.com/sumup-oss/intl-js/blob/e855336/src/lib/number-format/index.ts#L162)
+[lib/number-format/index.ts:164](https://github.com/sumup-oss/intl-js/blob/05c2cca/src/lib/number-format/index.ts#L164)
 
 ___
 
@@ -216,6 +141,17 @@ ___
 ▸ **resolveNumberFormat**(`locales?`, `options?`): ``null`` \| `NumberFormat`
 
 Resolves the locale and collation options that are used to format a number.
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `locales?` | `string` \| `string`[] |
+| `options?` | `NumberFormatOptions` |
+
+#### Returns
+
+``null`` \| `NumberFormat`
 
 **`Example`**
 
@@ -278,24 +214,11 @@ For convenience, `groupDelimiter` and`decimalDelimiter` are returned in
 In runtimes that don't support the `Intl.NumberFormat.resolvedOptions` API,
 `null` is returned.
 
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `locales?` | `string` \| `string`[] |
-| `options?` | `NumberFormatOptions` |
-
-#### Returns
-
-``null`` \| `NumberFormat`
-
 #### Defined in
 
-[lib/number-format/index.ts:306](https://github.com/sumup-oss/intl-js/blob/e855336/src/lib/number-format/index.ts#L306)
+[lib/number-format/index.ts:310](https://github.com/sumup-oss/intl-js/blob/05c2cca/src/lib/number-format/index.ts#L310)
 
-___
-
-## Currency Functions
+## Currency
 
 ### formatCurrency
 
@@ -303,6 +226,19 @@ ___
 
 Formats a number in the country's official currency
 with support for various [notations](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/NumberFormat#Using_notation).
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `value` | `number` |
+| `locales?` | `string` \| `string`[] |
+| `currency?` | `string` |
+| `options?` | `NumberFormatOptions` |
+
+#### Returns
+
+`string`
 
 **`Example`**
 
@@ -319,6 +255,21 @@ formatCurrency(16, 'en-GB', null, { currencyDisplay: 'name' }); // '16.00 Britis
 In runtimes that don't support the `Intl.NumberFormat` API, the currency is
 formatted using the `Number.toLocaleString` API.
 
+The COP and HUF currencies are formatted without decimals.
+
+#### Defined in
+
+[lib/number-format/index.ts:98](https://github.com/sumup-oss/intl-js/blob/05c2cca/src/lib/number-format/index.ts#L98)
+
+___
+
+### formatCurrencyToParts
+
+▸ **formatCurrencyToParts**(`value`, `locales?`, `currency?`, `options?`): `NumberFormatPart`[]
+
+Formats a number in the country's official currency
+with support for various [notations](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/NumberFormat#Using_notation).
+
 #### Parameters
 
 | Name | Type |
@@ -330,20 +281,7 @@ formatted using the `Number.toLocaleString` API.
 
 #### Returns
 
-`string`
-
-#### Defined in
-
-[lib/number-format/index.ts:96](https://github.com/sumup-oss/intl-js/blob/e855336/src/lib/number-format/index.ts#L96)
-
-___
-
-### formatCurrencyToParts
-
-▸ **formatCurrencyToParts**(`value`, `locales?`, `currency?`, `options?`): `NumberFormatPart`[]
-
-Formats a number in the country's official currency
-with support for various [notations](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/NumberFormat#Using_notation).
+`NumberFormatPart`[]
 
 **`Example`**
 
@@ -383,22 +321,11 @@ formatCurrencyToParts(16, 'en-GB', null, { currencyDisplay: 'name' });
 In runtimes that don't support the `Intl.NumberFormat.formatToParts` API,
 the currency is localized and returned as a single integer part.
 
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `value` | `number` |
-| `locales?` | `string` \| `string`[] |
-| `currency?` | `string` |
-| `options?` | `NumberFormatOptions` |
-
-#### Returns
-
-`NumberFormatPart`[]
+The COP and HUF currencies are formatted without decimals.
 
 #### Defined in
 
-[lib/number-format/index.ts:217](https://github.com/sumup-oss/intl-js/blob/e855336/src/lib/number-format/index.ts#L217)
+[lib/number-format/index.ts:221](https://github.com/sumup-oss/intl-js/blob/05c2cca/src/lib/number-format/index.ts#L221)
 
 ___
 
@@ -408,6 +335,18 @@ ___
 
 Resolves the locale and collation options that are used to format a number
 in the country's official currency.
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `locales?` | `string` \| `string`[] |
+| `currency?` | `string` |
+| `options?` | `NumberFormatOptions` |
+
+#### Returns
+
+``null`` \| `NumberFormat`
 
 **`Example`**
 
@@ -475,25 +414,13 @@ For convenience, `groupDelimiter`,`decimalDelimiter`, `currencySymbol`, and
 In runtimes that don't support the `Intl.NumberFormat.resolvedOptions` API,
 `null` is returned.
 
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `locales?` | `string` \| `string`[] |
-| `currency?` | `string` |
-| `options?` | `NumberFormatOptions` |
-
-#### Returns
-
-``null`` \| `NumberFormat`
+The COP and HUF currencies are formatted without decimals.
 
 #### Defined in
 
-[lib/number-format/index.ts:387](https://github.com/sumup-oss/intl-js/blob/e855336/src/lib/number-format/index.ts#L387)
+[lib/number-format/index.ts:393](https://github.com/sumup-oss/intl-js/blob/05c2cca/src/lib/number-format/index.ts#L393)
 
-___
-
-## Date &amp; Time Functions
+## Date &amp; Time
 
 ### formatDateTime
 
@@ -502,6 +429,18 @@ ___
 Formats a `Date` with support for various
 [date](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/DateTimeFormat/DateTimeFormat#datestyle)
 and [time](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/DateTimeFormat/DateTimeFormat#timestyle) styles.
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `date` | `Date` |
+| `locales?` | `string` \| `string`[] |
+| `options?` | `DateTimeFormatOptions` |
+
+#### Returns
+
+`string`
 
 **`Example`**
 
@@ -527,21 +466,9 @@ formatted using the `Date.toLocale(Date|Time)String` API.
 In runtimes that don't support the `dateStyle` and `timeStyle` options, the
 styles are approximated using fallback options.
 
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `date` | `Date` |
-| `locales?` | `string` \| `string`[] |
-| `options?` | `DateTimeFormatOptions` |
-
-#### Returns
-
-`string`
-
 #### Defined in
 
-[lib/date-time-format/index.ts:121](https://github.com/sumup-oss/intl-js/blob/e855336/src/lib/date-time-format/index.ts#L121)
+[lib/date-time-format/index.ts:121](https://github.com/sumup-oss/intl-js/blob/05c2cca/src/lib/date-time-format/index.ts#L121)
 
 ___
 
@@ -551,6 +478,18 @@ ___
 
 Formats a `Date` with support for various
 [date styles](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/DateTimeFormat/DateTimeFormat#datestyle).
+
+#### Parameters
+
+| Name | Type | Default value |
+| :------ | :------ | :------ |
+| `date` | `Date` | `undefined` |
+| `locales?` | `string` \| `string`[] | `undefined` |
+| `dateStyle` | `undefined` \| ``"short"`` \| ``"long"`` \| ``"full"`` \| ``"medium"`` | `'short'` |
+
+#### Returns
+
+`string`
 
 **`Example`**
 
@@ -574,21 +513,9 @@ formatted using the `Date.toLocale(Date|Time)String` API.
 In runtimes that don't support the `dateStyle` option, the styles are
 approximated using fallback options.
 
-#### Parameters
-
-| Name | Type | Default value |
-| :------ | :------ | :------ |
-| `date` | `Date` | `undefined` |
-| `locales?` | `string` \| `string`[] | `undefined` |
-| `dateStyle` | `undefined` \| ``"short"`` \| ``"long"`` \| ``"full"`` \| ``"medium"`` | `'short'` |
-
-#### Returns
-
-`string`
-
 #### Defined in
 
-[lib/date-time-format/index.ts:81](https://github.com/sumup-oss/intl-js/blob/e855336/src/lib/date-time-format/index.ts#L81)
+[lib/date-time-format/index.ts:81](https://github.com/sumup-oss/intl-js/blob/05c2cca/src/lib/date-time-format/index.ts#L81)
 
 ___
 
@@ -598,6 +525,18 @@ ___
 
 Formats a `Date` with support for various
 [time styles](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/DateTimeFormat/DateTimeFormat#datestyle).
+
+#### Parameters
+
+| Name | Type | Default value |
+| :------ | :------ | :------ |
+| `date` | `Date` | `undefined` |
+| `locales?` | `string` \| `string`[] | `undefined` |
+| `timeStyle` | `undefined` \| ``"short"`` \| ``"long"`` \| ``"full"`` \| ``"medium"`` | `'short'` |
+
+#### Returns
+
+`string`
 
 **`Example`**
 
@@ -621,21 +560,9 @@ formatted using the `Date.toLocale(Date|Time)String` API.
 In runtimes that don't support the `timeStyle` option, the styles are
 approximated using fallback options.
 
-#### Parameters
-
-| Name | Type | Default value |
-| :------ | :------ | :------ |
-| `date` | `Date` | `undefined` |
-| `locales?` | `string` \| `string`[] | `undefined` |
-| `timeStyle` | `undefined` \| ``"short"`` \| ``"long"`` \| ``"full"`` \| ``"medium"`` | `'short'` |
-
-#### Returns
-
-`string`
-
 #### Defined in
 
-[lib/date-time-format/index.ts:113](https://github.com/sumup-oss/intl-js/blob/e855336/src/lib/date-time-format/index.ts#L113)
+[lib/date-time-format/index.ts:113](https://github.com/sumup-oss/intl-js/blob/05c2cca/src/lib/date-time-format/index.ts#L113)
 
 ___
 
@@ -646,6 +573,18 @@ ___
 Formats a `Date` to parts with support for various
 [date](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/DateTimeFormat/DateTimeFormat#datestyle)
 and [time](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/DateTimeFormat/DateTimeFormat#timestyle) styles.
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `date` | `Date` |
+| `locales?` | `string` \| `string`[] |
+| `options?` | `DateTimeFormatOptions` |
+
+#### Returns
+
+(`DateTimeFormatPart` \| { `type`: ``"date"`` ; `value`: `string`  })[]
 
 **`Example`**
 
@@ -689,21 +628,9 @@ formatDateTimeToParts(date, 'en-GB', {
 In runtimes that don't support the `Intl.DateTimeFormat.formatToParts` API,
 the date is localized and returned as a single string literal part.
 
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `date` | `Date` |
-| `locales?` | `string` \| `string`[] |
-| `options?` | `DateTimeFormatOptions` |
-
-#### Returns
-
-(`DateTimeFormatPart` \| { `type`: ``"date"`` ; `value`: `string`  })[]
-
 #### Defined in
 
-[lib/date-time-format/index.ts:210](https://github.com/sumup-oss/intl-js/blob/e855336/src/lib/date-time-format/index.ts#L210)
+[lib/date-time-format/index.ts:210](https://github.com/sumup-oss/intl-js/blob/05c2cca/src/lib/date-time-format/index.ts#L210)
 
 ___
 
@@ -712,6 +639,17 @@ ___
 ▸ **resolveDateTimeFormat**(`locales?`, `options?`): ``null`` \| `ResolvedDateTimeFormatOptions`
 
 Resolves the locale and collation options that are used to format a `Date`.
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `locales?` | `string` \| `string`[] |
+| `options?` | `DateTimeFormatOptions` |
+
+#### Returns
+
+``null`` \| `ResolvedDateTimeFormatOptions`
 
 **`Example`**
 
@@ -759,17 +697,75 @@ resolveDateTimeFormat('en-GB', {
 In runtimes that don't support the `Intl.DateTimeFormat.resolvedOptions` API,
 `null` is returned.
 
-#### Parameters
+#### Defined in
 
-| Name | Type |
-| :------ | :------ |
-| `locales?` | `string` \| `string`[] |
-| `options?` | `DateTimeFormatOptions` |
+[lib/date-time-format/index.ts:280](https://github.com/sumup-oss/intl-js/blob/05c2cca/src/lib/date-time-format/index.ts#L280)
 
-#### Returns
+## Other
 
-``null`` \| `ResolvedDateTimeFormatOptions`
+### CURRENCIES
+
+• `Const` **CURRENCIES**: `Object`
+
+An object that maps a 2 char country code to its official 3 char currency code.
+[View all supported countries](https://github.com/sumup-oss/intl-js/blob/main/src/data/currencies.ts).
+
+#### Index signature
+
+▪ [country: `string`]: `Currency`
 
 #### Defined in
 
-[lib/date-time-format/index.ts:280](https://github.com/sumup-oss/intl-js/blob/e855336/src/lib/date-time-format/index.ts#L280)
+[data/currencies.ts:22](https://github.com/sumup-oss/intl-js/blob/05c2cca/src/data/currencies.ts#L22)
+
+___
+
+### isDateTimeFormatSupported
+
+• `Const` **isDateTimeFormatSupported**: `boolean`
+
+Whether the `Intl` and `Intl.DateTimeFormat` APIs
+are supported by the runtime.
+
+#### Defined in
+
+[lib/date-time-format/intl.ts:24](https://github.com/sumup-oss/intl-js/blob/05c2cca/src/lib/date-time-format/intl.ts#L24)
+
+___
+
+### isDateTimeFormatToPartsSupported
+
+• `Const` **isDateTimeFormatToPartsSupported**: `boolean`
+
+Whether the `Intl`, `Intl.DateTimeFormat`, and
+`Intl.DateTimeFormat.formatToParts` APIs are supported by the runtime.
+
+#### Defined in
+
+[lib/date-time-format/intl.ts:38](https://github.com/sumup-oss/intl-js/blob/05c2cca/src/lib/date-time-format/intl.ts#L38)
+
+___
+
+### isNumberFormatSupported
+
+• `Const` **isNumberFormatSupported**: `boolean`
+
+Whether the `Intl` and `Intl.NumberFormat` APIs
+are supported by the runtime.
+
+#### Defined in
+
+[lib/number-format/intl.ts:24](https://github.com/sumup-oss/intl-js/blob/05c2cca/src/lib/number-format/intl.ts#L24)
+
+___
+
+### isNumberFormatToPartsSupported
+
+• `Const` **isNumberFormatToPartsSupported**: `boolean`
+
+Whether the `Intl`, `Intl.NumberFormat`, and
+`Intl.NumberFormat.formatToParts` APIs are supported by the runtime.
+
+#### Defined in
+
+[lib/number-format/intl.ts:38](https://github.com/sumup-oss/intl-js/blob/05c2cca/src/lib/number-format/intl.ts#L38)
