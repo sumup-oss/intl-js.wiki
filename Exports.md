@@ -67,7 +67,7 @@ formatted using the `Number.toLocaleString` API.
 
 #### Defined in
 
-[lib/number-format/index.ts:67](https://github.com/sumup-oss/intl-js/blob/2228b68/src/lib/number-format/index.ts#L67)
+[lib/number-format/index.ts:67](https://github.com/sumup-oss/intl-js/blob/3433740a862b18bee4555ed438f67dd6c7ac9260/src/lib/number-format/index.ts#L67)
 
 ___
 
@@ -132,7 +132,7 @@ the number is localized and returned as a single integer part.
 
 #### Defined in
 
-[lib/number-format/index.ts:164](https://github.com/sumup-oss/intl-js/blob/2228b68/src/lib/number-format/index.ts#L164)
+[lib/number-format/index.ts:164](https://github.com/sumup-oss/intl-js/blob/3433740a862b18bee4555ed438f67dd6c7ac9260/src/lib/number-format/index.ts#L164)
 
 ___
 
@@ -216,7 +216,7 @@ In runtimes that don't support the `Intl.NumberFormat.resolvedOptions` API,
 
 #### Defined in
 
-[lib/number-format/index.ts:310](https://github.com/sumup-oss/intl-js/blob/2228b68/src/lib/number-format/index.ts#L310)
+[lib/number-format/index.ts:310](https://github.com/sumup-oss/intl-js/blob/3433740a862b18bee4555ed438f67dd6c7ac9260/src/lib/number-format/index.ts#L310)
 
 ## Currency
 
@@ -259,7 +259,7 @@ The COP and HUF currencies are formatted without decimals.
 
 #### Defined in
 
-[lib/number-format/index.ts:98](https://github.com/sumup-oss/intl-js/blob/2228b68/src/lib/number-format/index.ts#L98)
+[lib/number-format/index.ts:98](https://github.com/sumup-oss/intl-js/blob/3433740a862b18bee4555ed438f67dd6c7ac9260/src/lib/number-format/index.ts#L98)
 
 ___
 
@@ -325,7 +325,7 @@ The COP and HUF currencies are formatted without decimals.
 
 #### Defined in
 
-[lib/number-format/index.ts:221](https://github.com/sumup-oss/intl-js/blob/2228b68/src/lib/number-format/index.ts#L221)
+[lib/number-format/index.ts:221](https://github.com/sumup-oss/intl-js/blob/3433740a862b18bee4555ed438f67dd6c7ac9260/src/lib/number-format/index.ts#L221)
 
 ___
 
@@ -418,7 +418,7 @@ The COP and HUF currencies are formatted without decimals.
 
 #### Defined in
 
-[lib/number-format/index.ts:393](https://github.com/sumup-oss/intl-js/blob/2228b68/src/lib/number-format/index.ts#L393)
+[lib/number-format/index.ts:393](https://github.com/sumup-oss/intl-js/blob/3433740a862b18bee4555ed438f67dd6c7ac9260/src/lib/number-format/index.ts#L393)
 
 ## Date &amp; Time
 
@@ -468,7 +468,7 @@ styles are approximated using fallback options.
 
 #### Defined in
 
-[lib/date-time-format/index.ts:55](https://github.com/sumup-oss/intl-js/blob/2228b68/src/lib/date-time-format/index.ts#L55)
+[lib/date-time-format/index.ts:55](https://github.com/sumup-oss/intl-js/blob/3433740a862b18bee4555ed438f67dd6c7ac9260/src/lib/date-time-format/index.ts#L55)
 
 ___
 
@@ -515,7 +515,7 @@ approximated using fallback options.
 
 #### Defined in
 
-[lib/date-time-format/index.ts:81](https://github.com/sumup-oss/intl-js/blob/2228b68/src/lib/date-time-format/index.ts#L81)
+[lib/date-time-format/index.ts:81](https://github.com/sumup-oss/intl-js/blob/3433740a862b18bee4555ed438f67dd6c7ac9260/src/lib/date-time-format/index.ts#L81)
 
 ___
 
@@ -562,7 +562,7 @@ approximated using fallback options.
 
 #### Defined in
 
-[lib/date-time-format/index.ts:113](https://github.com/sumup-oss/intl-js/blob/2228b68/src/lib/date-time-format/index.ts#L113)
+[lib/date-time-format/index.ts:113](https://github.com/sumup-oss/intl-js/blob/3433740a862b18bee4555ed438f67dd6c7ac9260/src/lib/date-time-format/index.ts#L113)
 
 ___
 
@@ -630,7 +630,7 @@ the date is localized and returned as a single string literal part.
 
 #### Defined in
 
-[lib/date-time-format/index.ts:208](https://github.com/sumup-oss/intl-js/blob/2228b68/src/lib/date-time-format/index.ts#L208)
+[lib/date-time-format/index.ts:208](https://github.com/sumup-oss/intl-js/blob/3433740a862b18bee4555ed438f67dd6c7ac9260/src/lib/date-time-format/index.ts#L208)
 
 ___
 
@@ -699,7 +699,7 @@ In runtimes that don't support the `Intl.DateTimeFormat.resolvedOptions` API,
 
 #### Defined in
 
-[lib/date-time-format/index.ts:278](https://github.com/sumup-oss/intl-js/blob/2228b68/src/lib/date-time-format/index.ts#L278)
+[lib/date-time-format/index.ts:278](https://github.com/sumup-oss/intl-js/blob/3433740a862b18bee4555ed438f67dd6c7ac9260/src/lib/date-time-format/index.ts#L278)
 
 ## Other
 
@@ -716,7 +716,7 @@ An object that maps a 2 char country code to its official 3 char currency code.
 
 #### Defined in
 
-[data/currencies.ts:22](https://github.com/sumup-oss/intl-js/blob/2228b68/src/data/currencies.ts#L22)
+[data/currencies.ts:22](https://github.com/sumup-oss/intl-js/blob/3433740a862b18bee4555ed438f67dd6c7ac9260/src/data/currencies.ts#L22)
 
 ___
 
@@ -729,7 +729,7 @@ are supported by the runtime.
 
 #### Defined in
 
-[lib/date-time-format/intl.ts:24](https://github.com/sumup-oss/intl-js/blob/2228b68/src/lib/date-time-format/intl.ts#L24)
+[lib/date-time-format/intl.ts:24](https://github.com/sumup-oss/intl-js/blob/3433740a862b18bee4555ed438f67dd6c7ac9260/src/lib/date-time-format/intl.ts#L24)
 
 ___
 
@@ -742,7 +742,7 @@ Whether the `Intl`, `Intl.DateTimeFormat`, and
 
 #### Defined in
 
-[lib/date-time-format/intl.ts:38](https://github.com/sumup-oss/intl-js/blob/2228b68/src/lib/date-time-format/intl.ts#L38)
+[lib/date-time-format/intl.ts:38](https://github.com/sumup-oss/intl-js/blob/3433740a862b18bee4555ed438f67dd6c7ac9260/src/lib/date-time-format/intl.ts#L38)
 
 ___
 
@@ -755,7 +755,7 @@ are supported by the runtime.
 
 #### Defined in
 
-[lib/number-format/intl.ts:24](https://github.com/sumup-oss/intl-js/blob/2228b68/src/lib/number-format/intl.ts#L24)
+[lib/number-format/intl.ts:24](https://github.com/sumup-oss/intl-js/blob/3433740a862b18bee4555ed438f67dd6c7ac9260/src/lib/number-format/intl.ts#L24)
 
 ___
 
@@ -768,4 +768,4 @@ Whether the `Intl`, `Intl.NumberFormat`, and
 
 #### Defined in
 
-[lib/number-format/intl.ts:38](https://github.com/sumup-oss/intl-js/blob/2228b68/src/lib/number-format/intl.ts#L38)
+[lib/number-format/intl.ts:38](https://github.com/sumup-oss/intl-js/blob/3433740a862b18bee4555ed438f67dd6c7ac9260/src/lib/number-format/intl.ts#L38)
