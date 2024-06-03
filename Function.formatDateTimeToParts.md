@@ -1,0 +1,67 @@
+[@sumup/intl](../wiki/globals) / formatDateTimeToParts
+
+# Function: formatDateTimeToParts()
+
+> **formatDateTimeToParts**(`date`, `locales`?, `options`?): (`DateTimeFormatPart` \| `object`)[]
+
+Formats a `Date` to parts with support for various
+[date](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/DateTimeFormat/DateTimeFormat#datestyle)
+and [time](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/DateTimeFormat/DateTimeFormat#timestyle) styles.
+
+## Parameters
+
+• **date**: `Date`
+
+• **locales?**: `string` \| `string`[]
+
+• **options?**: `DateTimeFormatOptions`
+
+## Returns
+
+(`DateTimeFormatPart` \| `object`)[]
+
+## Example
+
+```ts
+import { formatDateTimeToParts } from '@sumup/intl';
+
+const time = new Date(2000, 1, 1, 9, 55);
+
+formatDateTimeToParts(date, 'de-DE');
+// [
+//   { type: 'day', value: '1' },
+//   { type: 'literal', value: '.' },
+//   { type: 'month', value: '2' },
+//   { type: 'literal', value: '.' },
+//   { type: 'year', value: '2000' },
+// ]
+formatDateTimeToParts(date, ['ban', 'id']);
+// [
+//   { type: 'day', value: '1' },
+//   { type: 'literal', value: '/' },
+//   { type: 'month', value: '2' },
+//   { type: 'literal', value: '/' },
+//   { type: 'year', value: '2000' },
+// ]
+formatDateTimeToParts(date, 'en-GB', {
+  year: 'numeric',
+  month: 'short',
+  day: 'numeric',
+});
+// [
+//   ({ type: 'day', value: '1' },
+//   { type: 'literal', value: ' ' },
+//   { type: 'month', value: 'Feb' },
+//   { type: 'literal', value: ' ' },
+//   { type: 'year', value: '2000' })
+// ]
+```
+
+## Remarks
+
+In runtimes that don't support the `Intl.DateTimeFormat.formatToParts` API,
+the date is localized and returned as a single string literal part.
+
+## Source
+
+[lib/date-time-format/index.ts:208](https://github.com/sumup-oss/intl-js/blob/77d64401512829a1bd955f815298a6743497158c/src/lib/date-time-format/index.ts#L208)

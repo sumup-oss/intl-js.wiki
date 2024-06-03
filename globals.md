@@ -1,33 +1,29 @@
-[**@sumup/intl**](README.md) • **Docs**
-
-***
-
 # @sumup/intl
 
 ## Number
 
-- [formatNumber](functions/formatNumber.md)
-- [formatNumberToParts](functions/formatNumberToParts.md)
-- [resolveNumberFormat](functions/resolveNumberFormat.md)
+- [formatNumber](../wiki/Function.formatNumber)
+- [formatNumberToParts](../wiki/Function.formatNumberToParts)
+- [resolveNumberFormat](../wiki/Function.resolveNumberFormat)
 
 ## Currency
 
-- [formatCurrency](functions/formatCurrency.md)
-- [formatCurrencyToParts](functions/formatCurrencyToParts.md)
-- [resolveCurrencyFormat](functions/resolveCurrencyFormat.md)
+- [formatCurrency](../wiki/Function.formatCurrency)
+- [formatCurrencyToParts](../wiki/Function.formatCurrencyToParts)
+- [resolveCurrencyFormat](../wiki/Function.resolveCurrencyFormat)
 
 ## Date & Time
 
-- [formatDateTime](functions/formatDateTime.md)
-- [formatDate](functions/formatDate.md)
-- [formatTime](functions/formatTime.md)
-- [formatDateTimeToParts](functions/formatDateTimeToParts.md)
-- [resolveDateTimeFormat](functions/resolveDateTimeFormat.md)
+- [formatDateTime](../wiki/Function.formatDateTime)
+- [formatDate](../wiki/Function.formatDate)
+- [formatTime](../wiki/Function.formatTime)
+- [formatDateTimeToParts](../wiki/Function.formatDateTimeToParts)
+- [resolveDateTimeFormat](../wiki/Function.resolveDateTimeFormat)
 
 ## Other
 
-- [CURRENCIES](variables/CURRENCIES.md)
-- [isDateTimeFormatSupported](variables/isDateTimeFormatSupported.md)
-- [isDateTimeFormatToPartsSupported](variables/isDateTimeFormatToPartsSupported.md)
-- [isNumberFormatSupported](variables/isNumberFormatSupported.md)
-- [isNumberFormatToPartsSupported](variables/isNumberFormatToPartsSupported.md)
+- [CURRENCIES](../wiki/Variable.CURRENCIES)
+- [isDateTimeFormatSupported](../wiki/Variable.isDateTimeFormatSupported)
+- [isDateTimeFormatToPartsSupported](../wiki/Variable.isDateTimeFormatToPartsSupported)
+- [isNumberFormatSupported](../wiki/Variable.isNumberFormatSupported)
+- [isNumberFormatToPartsSupported](../wiki/Variable.isNumberFormatToPartsSupported)

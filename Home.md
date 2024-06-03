@@ -11,12 +11,12 @@ Format 🔢 numbers, 💱 currency values, 📅 dates, and 🕘 times for any lo
 
 ## Table of contents
 
-- [Introduction](#introduction)
-- [Installation](#installation)
-- [Usage](#usage)
+- [Introduction](../wiki/#introduction)
+- [Installation](../wiki/#installation)
+- [Usage](../wiki/#usage)
 - [API reference](https://github.com/sumup-oss/intl-js/wiki/Exports)
-- [Code of Conduct](#code-of-conduct)
-- [About SumUp](#about-sumup)
+- [Code of Conduct](../wiki/#code-of-conduct)
+- [About SumUp](../wiki/#about-sumup)
 
 ## Introduction
 
@@ -28,7 +28,7 @@ Creating instances of `Intl.*` formatters is an [expensive operation](https://bl
 
 ### Compatibility
 
-`@sumup/intl` works in [modern browsers](https://caniuse.com/mdn-javascript_builtins_intl_numberformat_numberformat,mdn-javascript_builtins_intl_datetimeformat_datetimeformat) as well as server runtimes with support for the `Intl` APIs (such as Node 10+[^1]). When the `Intl` APIs aren't (fully) available, `@sumup/intl` tries to gracefully degrade. Please refer to the [API reference](#api-reference) to learn how certain functions behave when the runtime doesn't support the necessary APIs. If you need to support legacy browsers, consider including [polyfills](https://formatjs.io/docs/polyfills/).
+`@sumup/intl` works in [modern browsers](https://caniuse.com/mdn-javascript_builtins_intl_numberformat_numberformat,mdn-javascript_builtins_intl_datetimeformat_datetimeformat) as well as server runtimes with support for the `Intl` APIs (such as Node 10+[^1]). When the `Intl` APIs aren't (fully) available, `@sumup/intl` tries to gracefully degrade. Please refer to the [API reference](../wiki/#api-reference) to learn how certain functions behave when the runtime doesn't support the necessary APIs. If you need to support legacy browsers, consider including [polyfills](https://formatjs.io/docs/polyfills/).
 
 [^1]: [Node](https://nodejs.org/en/) supports the `Intl` APIs since v8, however, it includes only the English localizations up to v12. Node v13 and above support all locales. If you're unable to use Node v13+, you can either include [polyfills](https://formatjs.io/docs/polyfills/) or use a [custom Node build](https://nodejs.org/docs/latest-v8.x/api/intl.html#intl_options_for_building_node_js).
 
@@ -88,13 +88,13 @@ Each type of data can be formatted with three increasingly advanced functions:
 
 ## Code of Conduct
 
-We want to foster an inclusive and friendly community around our Open Source efforts. Like all SumUp Open Source projects, this project follows the Contributor Covenant Code of Conduct. Please, [read it and follow it](CODE_OF_CONDUCT.md).
+We want to foster an inclusive and friendly community around our Open Source efforts. Like all SumUp Open Source projects, this project follows the Contributor Covenant Code of Conduct. Please, [read it and follow it](../wiki/CODE_OF_CONDUCT).
 
 If you feel another member of the community violated our CoC or you are experiencing problems participating in our community because of another individual's behavior, please get in touch with our maintainers. We will enforce the CoC.
 
 ### Maintainers
 
-- [Connor Bär](mailto:connor.baer@sumup.com)
+- [Connor Bär](../wiki/mailto:connor.baer@sumup.com)
 
 ## About SumUp
 

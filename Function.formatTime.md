@@ -1,0 +1,46 @@
+[@sumup/intl](../wiki/globals) / formatTime
+
+# Function: formatTime()
+
+> **formatTime**(`date`, `locales`?, `timeStyle`?): `string`
+
+Formats a `Date` with support for various
+[time styles](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/DateTimeFormat/DateTimeFormat#datestyle).
+
+## Parameters
+
+• **date**: `Date`
+
+• **locales?**: `string` \| `string`[]
+
+• **timeStyle?**: `undefined` \| `"short"` \| `"long"` \| `"full"` \| `"medium"`= `'short'`
+
+## Returns
+
+`string`
+
+## Example
+
+```ts
+import { formatTime } from '@sumup/intl';
+
+const time = new Date(2000, 1, 1, 9, 55);
+const locale = 'en-GB';
+
+formatTime(time, locale, 'short'); // '09:55'
+formatTime(time, locale, 'medium'); // '09:55:00'
+formatTime(time, locale, 'long'); // '09:55:00 CET'
+formatTime(time, locale, 'full'); // '09:55:00 Central European Standard Time'
+```
+
+## Remarks
+
+In runtimes that don't support the `Intl.DateTimeFormat` API, the date is
+formatted using the `Date.toLocale(Date|Time)String` API.
+
+In runtimes that don't support the `timeStyle` option, the styles are
+approximated using fallback options.
+
+## Source
+
+[lib/date-time-format/index.ts:113](https://github.com/sumup-oss/intl-js/blob/77d64401512829a1bd955f815298a6743497158c/src/lib/date-time-format/index.ts#L113)
