@@ -1,4 +1,4 @@
-[@sumup/intl](../wiki/globals) / isDateTimeFormatToPartsSupported
+[@sumup/intl](../wiki/Home) / isDateTimeFormatToPartsSupported
 
 # Variable: isDateTimeFormatToPartsSupported
 
@@ -9,4 +9,4 @@ Whether the `Intl`, `Intl.DateTimeFormat`, and
 
 ## Source
 
-[lib/date-time-format/intl.ts:38](https://github.com/sumup-oss/intl-js/blob/1c2ed80977bc73d07ab7ce9cba30ee88a96e52f7/src/lib/date-time-format/intl.ts#L38)
+[lib/date-time-format/intl.ts:38](https://github.com/sumup-oss/intl-js/blob/01f67808a89c7ad59cf206e7c4e5eecf0927e8de/src/lib/date-time-format/intl.ts#L38)

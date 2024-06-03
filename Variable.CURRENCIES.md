@@ -1,4 +1,4 @@
-[@sumup/intl](../wiki/globals) / CURRENCIES
+[@sumup/intl](../wiki/Home) / CURRENCIES
 
 # Variable: CURRENCIES
 
@@ -13,4 +13,4 @@ An object that maps a 2 char country code to its official 3 char currency code.
 
 ## Source
 
-[data/currencies.ts:22](https://github.com/sumup-oss/intl-js/blob/1c2ed80977bc73d07ab7ce9cba30ee88a96e52f7/src/data/currencies.ts#L22)
+[data/currencies.ts:22](https://github.com/sumup-oss/intl-js/blob/01f67808a89c7ad59cf206e7c4e5eecf0927e8de/src/data/currencies.ts#L22)

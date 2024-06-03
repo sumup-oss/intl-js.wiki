@@ -1,4 +1,4 @@
-[@sumup/intl](../wiki/globals) / formatNumberToParts
+[@sumup/intl](../wiki/Home) / formatNumberToParts
 
 # Function: formatNumberToParts()
 
@@ -10,11 +10,11 @@ and [notations](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Referenc
 
 ## Parameters
 
-• **value**: `number`
-
-• **locales?**: `string` \| `string`[]
-
-• **options?**: `NumberFormatOptions`
+| Parameter | Type |
+| :------ | :------ |
+| `value` | `number` |
+| `locales`? | `string` \| `string`[] |
+| `options`? | `NumberFormatOptions` |
 
 ## Returns
 
@@ -61,4 +61,4 @@ the number is localized and returned as a single integer part.
 
 ## Source
 
-[lib/number-format/index.ts:164](https://github.com/sumup-oss/intl-js/blob/1c2ed80977bc73d07ab7ce9cba30ee88a96e52f7/src/lib/number-format/index.ts#L164)
+[lib/number-format/index.ts:164](https://github.com/sumup-oss/intl-js/blob/01f67808a89c7ad59cf206e7c4e5eecf0927e8de/src/lib/number-format/index.ts#L164)

@@ -1,4 +1,4 @@
-[@sumup/intl](../wiki/globals) / formatCurrency
+[@sumup/intl](../wiki/Home) / formatCurrency
 
 # Function: formatCurrency()
 
@@ -9,13 +9,12 @@ with support for various [notations](https://developer.mozilla.org/en-US/docs/We
 
 ## Parameters
 
-• **value**: `number`
-
-• **locales?**: `string` \| `string`[]
-
-• **currency?**: `string`
-
-• **options?**: `NumberFormatOptions`
+| Parameter | Type |
+| :------ | :------ |
+| `value` | `number` |
+| `locales`? | `string` \| `string`[] |
+| `currency`? | `string` |
+| `options`? | `NumberFormatOptions` |
 
 ## Returns
 
@@ -40,4 +39,4 @@ The COP and HUF currencies are formatted without decimals.
 
 ## Source
 
-[lib/number-format/index.ts:98](https://github.com/sumup-oss/intl-js/blob/1c2ed80977bc73d07ab7ce9cba30ee88a96e52f7/src/lib/number-format/index.ts#L98)
+[lib/number-format/index.ts:98](https://github.com/sumup-oss/intl-js/blob/01f67808a89c7ad59cf206e7c4e5eecf0927e8de/src/lib/number-format/index.ts#L98)

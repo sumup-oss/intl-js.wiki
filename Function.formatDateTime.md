@@ -1,4 +1,4 @@
-[@sumup/intl](../wiki/globals) / formatDateTime
+[@sumup/intl](../wiki/Home) / formatDateTime
 
 # Function: formatDateTime()
 
@@ -10,11 +10,11 @@ and [time](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Glo
 
 ## Parameters
 
-• **date**: `Date`
-
-• **locales?**: `string` \| `string`[]
-
-• **options?**: `DateTimeFormatOptions`
+| Parameter | Type |
+| :------ | :------ |
+| `date` | `Date` |
+| `locales`? | `string` \| `string`[] |
+| `options`? | `DateTimeFormatOptions` |
 
 ## Returns
 
@@ -46,4 +46,4 @@ styles are approximated using fallback options.
 
 ## Source
 
-[lib/date-time-format/index.ts:55](https://github.com/sumup-oss/intl-js/blob/1c2ed80977bc73d07ab7ce9cba30ee88a96e52f7/src/lib/date-time-format/index.ts#L55)
+[lib/date-time-format/index.ts:55](https://github.com/sumup-oss/intl-js/blob/01f67808a89c7ad59cf206e7c4e5eecf0927e8de/src/lib/date-time-format/index.ts#L55)
