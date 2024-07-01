@@ -9,7 +9,7 @@ Resolves the locale and collation options that are used to format a `Date`.
 ## Parameters
 
 | Parameter | Type |
-| :------ | :------ |
+| ------ | ------ |
 | `locales`? | `string` \| `string`[] |
 | `options`? | `DateTimeFormatOptions` |
 
@@ -63,6 +63,6 @@ resolveDateTimeFormat('en-GB', {
 In runtimes that don't support the `Intl.DateTimeFormat.resolvedOptions` API,
 `null` is returned.
 
-## Source
+## Defined in
 
-[lib/date-time-format/index.ts:278](https://github.com/sumup-oss/intl-js/blob/191148d455d7d59e2464faa645541f1b8bdcf0ab/src/lib/date-time-format/index.ts#L278)
+[lib/date-time-format/index.ts:278](https://github.com/sumup-oss/intl-js/blob/1b898a993835c8c4ae17d80b2f8f7fec70b6bcd5/src/lib/date-time-format/index.ts#L278)

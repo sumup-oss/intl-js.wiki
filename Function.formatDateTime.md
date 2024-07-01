@@ -11,7 +11,7 @@ and [time](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Glo
 ## Parameters
 
 | Parameter | Type |
-| :------ | :------ |
+| ------ | ------ |
 | `date` | `Date` |
 | `locales`? | `string` \| `string`[] |
 | `options`? | `DateTimeFormatOptions` |
@@ -44,6 +44,6 @@ formatted using the `Date.toLocale(Date|Time)String` API.
 In runtimes that don't support the `dateStyle` and `timeStyle` options, the
 styles are approximated using fallback options.
 
-## Source
+## Defined in
 
-[lib/date-time-format/index.ts:55](https://github.com/sumup-oss/intl-js/blob/191148d455d7d59e2464faa645541f1b8bdcf0ab/src/lib/date-time-format/index.ts#L55)
+[lib/date-time-format/index.ts:55](https://github.com/sumup-oss/intl-js/blob/1b898a993835c8c4ae17d80b2f8f7fec70b6bcd5/src/lib/date-time-format/index.ts#L55)

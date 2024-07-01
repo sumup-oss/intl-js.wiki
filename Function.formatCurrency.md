@@ -10,7 +10,7 @@ with support for various [notations](https://developer.mozilla.org/en-US/docs/We
 ## Parameters
 
 | Parameter | Type |
-| :------ | :------ |
+| ------ | ------ |
 | `value` | `number` |
 | `locales`? | `string` \| `string`[] |
 | `currency`? | `string` |
@@ -37,6 +37,6 @@ formatted using the `Number.toLocaleString` API.
 
 The COP and HUF currencies are formatted without decimals.
 
-## Source
+## Defined in
 
-[lib/number-format/index.ts:98](https://github.com/sumup-oss/intl-js/blob/191148d455d7d59e2464faa645541f1b8bdcf0ab/src/lib/number-format/index.ts#L98)
+[lib/number-format/index.ts:98](https://github.com/sumup-oss/intl-js/blob/1b898a993835c8c4ae17d80b2f8f7fec70b6bcd5/src/lib/number-format/index.ts#L98)

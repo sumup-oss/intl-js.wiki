@@ -7,10 +7,10 @@
 An object that maps a 2 char country code to its official 3 char currency code.
 [View all supported countries](https://github.com/sumup-oss/intl-js/blob/main/src/data/currencies.ts).
 
-## Index signature
+## Index Signature
 
  \[`country`: `string`\]: `Currency`
 
-## Source
+## Defined in
 
-[data/currencies.ts:22](https://github.com/sumup-oss/intl-js/blob/191148d455d7d59e2464faa645541f1b8bdcf0ab/src/data/currencies.ts#L22)
+[data/currencies.ts:22](https://github.com/sumup-oss/intl-js/blob/1b898a993835c8c4ae17d80b2f8f7fec70b6bcd5/src/data/currencies.ts#L22)

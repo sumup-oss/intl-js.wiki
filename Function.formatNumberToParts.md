@@ -11,7 +11,7 @@ and [notations](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Referenc
 ## Parameters
 
 | Parameter | Type |
-| :------ | :------ |
+| ------ | ------ |
 | `value` | `number` |
 | `locales`? | `string` \| `string`[] |
 | `options`? | `NumberFormatOptions` |
@@ -59,6 +59,6 @@ formatNumberToParts(16, 'en-GB', {
 In runtimes that don't support the `Intl.NumberFormat.formatToParts` API,
 the number is localized and returned as a single integer part.
 
-## Source
+## Defined in
 
-[lib/number-format/index.ts:164](https://github.com/sumup-oss/intl-js/blob/191148d455d7d59e2464faa645541f1b8bdcf0ab/src/lib/number-format/index.ts#L164)
+[lib/number-format/index.ts:164](https://github.com/sumup-oss/intl-js/blob/1b898a993835c8c4ae17d80b2f8f7fec70b6bcd5/src/lib/number-format/index.ts#L164)

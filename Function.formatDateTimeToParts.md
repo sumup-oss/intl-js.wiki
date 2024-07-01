@@ -11,7 +11,7 @@ and [time](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Glo
 ## Parameters
 
 | Parameter | Type |
-| :------ | :------ |
+| ------ | ------ |
 | `date` | `Date` |
 | `locales`? | `string` \| `string`[] |
 | `options`? | `DateTimeFormatOptions` |
@@ -62,6 +62,6 @@ formatDateTimeToParts(date, 'en-GB', {
 In runtimes that don't support the `Intl.DateTimeFormat.formatToParts` API,
 the date is localized and returned as a single string literal part.
 
-## Source
+## Defined in
 
-[lib/date-time-format/index.ts:208](https://github.com/sumup-oss/intl-js/blob/191148d455d7d59e2464faa645541f1b8bdcf0ab/src/lib/date-time-format/index.ts#L208)
+[lib/date-time-format/index.ts:208](https://github.com/sumup-oss/intl-js/blob/1b898a993835c8c4ae17d80b2f8f7fec70b6bcd5/src/lib/date-time-format/index.ts#L208)
