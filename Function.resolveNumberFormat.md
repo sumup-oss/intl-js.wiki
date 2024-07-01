@@ -80,4 +80,4 @@ In runtimes that don't support the `Intl.NumberFormat.resolvedOptions` API,
 
 ## Defined in
 
-[lib/number-format/index.ts:310](https://github.com/sumup-oss/intl-js/blob/79a4dbb4d4e094ad455d398feb9330b985a7b216/src/lib/number-format/index.ts#L310)
+[lib/number-format/index.ts:310](https://github.com/sumup-oss/intl-js/blob/c02d1eb3447fb33c7d2cd7c21db5829a7853b848/src/lib/number-format/index.ts#L310)
