@@ -9,4 +9,4 @@ are supported by the runtime.
 
 ## Defined in
 
-[lib/date-time-format/intl.ts:24](https://github.com/sumup-oss/intl-js/blob/f324a716d1e4f479a722d3cd919c5b1bd7b250da/src/lib/date-time-format/intl.ts#L24)
+[lib/date-time-format/intl.ts:24](https://github.com/sumup-oss/intl-js/blob/6690b9ddd3318cfa957c359302e534686caf1f4d/src/lib/date-time-format/intl.ts#L24)

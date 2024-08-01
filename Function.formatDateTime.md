@@ -46,4 +46,4 @@ styles are approximated using fallback options.
 
 ## Defined in
 
-[lib/date-time-format/index.ts:55](https://github.com/sumup-oss/intl-js/blob/f324a716d1e4f479a722d3cd919c5b1bd7b250da/src/lib/date-time-format/index.ts#L55)
+[lib/date-time-format/index.ts:55](https://github.com/sumup-oss/intl-js/blob/6690b9ddd3318cfa957c359302e534686caf1f4d/src/lib/date-time-format/index.ts#L55)

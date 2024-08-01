@@ -9,4 +9,4 @@ Whether the `Intl`, `Intl.NumberFormat`, and
 
 ## Defined in
 
-[lib/number-format/intl.ts:38](https://github.com/sumup-oss/intl-js/blob/f324a716d1e4f479a722d3cd919c5b1bd7b250da/src/lib/number-format/intl.ts#L38)
+[lib/number-format/intl.ts:38](https://github.com/sumup-oss/intl-js/blob/6690b9ddd3318cfa957c359302e534686caf1f4d/src/lib/number-format/intl.ts#L38)
