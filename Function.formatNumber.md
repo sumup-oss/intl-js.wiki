@@ -41,4 +41,4 @@ formatted using the `Number.toLocaleString` API.
 
 ## Defined in
 
-[lib/number-format/index.ts:67](https://github.com/sumup-oss/intl-js/blob/5a2ff7fe80f0c20c2ad3a64f51c0ab444d5fbf23/src/lib/number-format/index.ts#L67)
+[lib/number-format/index.ts:67](https://github.com/sumup-oss/intl-js/blob/4bf5fa6deff801eeeccd287909cd99e3eda1a9da/src/lib/number-format/index.ts#L67)
