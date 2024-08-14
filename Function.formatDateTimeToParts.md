@@ -1,4 +1,4 @@
-[@sumup/intl](../wiki/Home) / formatDateTimeToParts
+[@sumup-oss/intl](../wiki/Home) / formatDateTimeToParts
 
 # Function: formatDateTimeToParts()
 
@@ -23,7 +23,7 @@ and [time](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Glo
 ## Example
 
 ```ts
-import { formatDateTimeToParts } from '@sumup/intl';
+import { formatDateTimeToParts } from '@sumup-oss/intl';
 
 const time = new Date(2000, 1, 1, 9, 55);
 
@@ -64,4 +64,4 @@ the date is localized and returned as a single string literal part.
 
 ## Defined in
 
-[lib/date-time-format/index.ts:208](https://github.com/sumup-oss/intl-js/blob/bf12d9748d4eb6f626123d2996c1c2cbd2c253d2/src/lib/date-time-format/index.ts#L208)
+[lib/date-time-format/index.ts:208](https://github.com/sumup-oss/intl-js/blob/ae93e19cf675f287d85f99230c156c4989de8685/src/lib/date-time-format/index.ts#L208)

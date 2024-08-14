@@ -1,4 +1,4 @@
-[@sumup/intl](../wiki/Home) / resolveCurrencyFormat
+[@sumup-oss/intl](../wiki/Home) / resolveCurrencyFormat
 
 # Function: resolveCurrencyFormat()
 
@@ -22,7 +22,7 @@ in the country's official currency.
 ## Example
 
 ```ts
-import { resolveCurrencyFormat } from '@sumup/intl';
+import { resolveCurrencyFormat } from '@sumup-oss/intl';
 
 resolveCurrencyFormat();
 // {
@@ -89,4 +89,4 @@ The COP and HUF currencies are formatted without decimals.
 
 ## Defined in
 
-[lib/number-format/index.ts:370](https://github.com/sumup-oss/intl-js/blob/bf12d9748d4eb6f626123d2996c1c2cbd2c253d2/src/lib/number-format/index.ts#L370)
+[lib/number-format/index.ts:370](https://github.com/sumup-oss/intl-js/blob/ae93e19cf675f287d85f99230c156c4989de8685/src/lib/number-format/index.ts#L370)

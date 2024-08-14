@@ -1,4 +1,4 @@
-[@sumup/intl](../wiki/Home) / formatTime
+[@sumup-oss/intl](../wiki/Home) / formatTime
 
 # Function: formatTime()
 
@@ -22,7 +22,7 @@ Formats a `Date` with support for various
 ## Example
 
 ```ts
-import { formatTime } from '@sumup/intl';
+import { formatTime } from '@sumup-oss/intl';
 
 const time = new Date(2000, 1, 1, 9, 55);
 const locale = 'en-GB';
@@ -43,4 +43,4 @@ approximated using fallback options.
 
 ## Defined in
 
-[lib/date-time-format/index.ts:113](https://github.com/sumup-oss/intl-js/blob/bf12d9748d4eb6f626123d2996c1c2cbd2c253d2/src/lib/date-time-format/index.ts#L113)
+[lib/date-time-format/index.ts:113](https://github.com/sumup-oss/intl-js/blob/ae93e19cf675f287d85f99230c156c4989de8685/src/lib/date-time-format/index.ts#L113)

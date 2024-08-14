@@ -1,4 +1,4 @@
-[@sumup/intl](../wiki/Home) / formatNumberToParts
+[@sumup-oss/intl](../wiki/Home) / formatNumberToParts
 
 # Function: formatNumberToParts()
 
@@ -23,7 +23,7 @@ and [notations](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Referenc
 ## Example
 
 ```ts
-import { formatNumberToParts } from '@sumup/intl';
+import { formatNumberToParts } from '@sumup-oss/intl';
 
 formatNumberToParts(12345.67, 'de-DE');
 // [
@@ -61,4 +61,4 @@ the number is localized and returned as a single integer part.
 
 ## Defined in
 
-[lib/number-format/index.ts:153](https://github.com/sumup-oss/intl-js/blob/bf12d9748d4eb6f626123d2996c1c2cbd2c253d2/src/lib/number-format/index.ts#L153)
+[lib/number-format/index.ts:153](https://github.com/sumup-oss/intl-js/blob/ae93e19cf675f287d85f99230c156c4989de8685/src/lib/number-format/index.ts#L153)

@@ -1,4 +1,4 @@
-# @sumup/intl
+# @sumup-oss/intl
 
 ## Number
 

@@ -1,4 +1,4 @@
-[@sumup/intl](../wiki/Home) / formatNumber
+[@sumup-oss/intl](../wiki/Home) / formatNumber
 
 # Function: formatNumber()
 
@@ -23,7 +23,7 @@ and [notations](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Referenc
 ## Example
 
 ```ts
-import { formatNumber } from '@sumup/intl';
+import { formatNumber } from '@sumup-oss/intl';
 
 formatNumber(12345.67, 'de-DE'); // '12.345,67'
 formatNumber(-0.89, ['ban', 'id']); // '-0,89'
@@ -41,4 +41,4 @@ formatted using the `Number.toLocaleString` API.
 
 ## Defined in
 
-[lib/number-format/index.ts:62](https://github.com/sumup-oss/intl-js/blob/bf12d9748d4eb6f626123d2996c1c2cbd2c253d2/src/lib/number-format/index.ts#L62)
+[lib/number-format/index.ts:62](https://github.com/sumup-oss/intl-js/blob/ae93e19cf675f287d85f99230c156c4989de8685/src/lib/number-format/index.ts#L62)

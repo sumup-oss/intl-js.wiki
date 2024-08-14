@@ -1,4 +1,4 @@
-[@sumup/intl](../wiki/Home) / formatCurrency
+[@sumup-oss/intl](../wiki/Home) / formatCurrency
 
 # Function: formatCurrency()
 
@@ -23,7 +23,7 @@ with support for various [notations](https://developer.mozilla.org/en-US/docs/We
 ## Example
 
 ```ts
-import { formatCurrency } from '@sumup/intl';
+import { formatCurrency } from '@sumup-oss/intl';
 
 formatCurrency(12345.67, 'de-DE'); // '12.345,67 €'
 formatCurrency(89, 'ja-JP', 'JPY'); // '￥89'
@@ -39,4 +39,4 @@ The COP and HUF currencies are formatted without decimals.
 
 ## Defined in
 
-[lib/number-format/index.ts:87](https://github.com/sumup-oss/intl-js/blob/bf12d9748d4eb6f626123d2996c1c2cbd2c253d2/src/lib/number-format/index.ts#L87)
+[lib/number-format/index.ts:87](https://github.com/sumup-oss/intl-js/blob/ae93e19cf675f287d85f99230c156c4989de8685/src/lib/number-format/index.ts#L87)

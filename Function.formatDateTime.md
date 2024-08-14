@@ -1,4 +1,4 @@
-[@sumup/intl](../wiki/Home) / formatDateTime
+[@sumup-oss/intl](../wiki/Home) / formatDateTime
 
 # Function: formatDateTime()
 
@@ -23,7 +23,7 @@ and [time](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Glo
 ## Example
 
 ```ts
-import { formatDateTime } from '@sumup/intl';
+import { formatDateTime } from '@sumup-oss/intl';
 
 formatDateTime(new Date(2000, 1, 1), 'de-DE'); // '1.2.2000'
 formatDateTime(new Date(2000, 1, 1), ['ban', 'id']); // '1/2/2000'
@@ -46,4 +46,4 @@ styles are approximated using fallback options.
 
 ## Defined in
 
-[lib/date-time-format/index.ts:55](https://github.com/sumup-oss/intl-js/blob/bf12d9748d4eb6f626123d2996c1c2cbd2c253d2/src/lib/date-time-format/index.ts#L55)
+[lib/date-time-format/index.ts:55](https://github.com/sumup-oss/intl-js/blob/ae93e19cf675f287d85f99230c156c4989de8685/src/lib/date-time-format/index.ts#L55)

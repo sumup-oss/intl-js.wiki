@@ -1,4 +1,4 @@
-[@sumup/intl](../wiki/Home) / formatCurrencyToParts
+[@sumup-oss/intl](../wiki/Home) / formatCurrencyToParts
 
 # Function: formatCurrencyToParts()
 
@@ -23,7 +23,7 @@ with support for various [notations](https://developer.mozilla.org/en-US/docs/We
 ## Example
 
 ```ts
-import { formatCurrencyToParts } from '@sumup/intl';
+import { formatCurrencyToParts } from '@sumup-oss/intl';
 
 formatCurrencyToParts(12345.67, 'de-DE');
 // [
@@ -62,4 +62,4 @@ The COP and HUF currencies are formatted without decimals.
 
 ## Defined in
 
-[lib/number-format/index.ts:204](https://github.com/sumup-oss/intl-js/blob/bf12d9748d4eb6f626123d2996c1c2cbd2c253d2/src/lib/number-format/index.ts#L204)
+[lib/number-format/index.ts:204](https://github.com/sumup-oss/intl-js/blob/ae93e19cf675f287d85f99230c156c4989de8685/src/lib/number-format/index.ts#L204)

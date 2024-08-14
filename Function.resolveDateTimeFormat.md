@@ -1,4 +1,4 @@
-[@sumup/intl](../wiki/Home) / resolveDateTimeFormat
+[@sumup-oss/intl](../wiki/Home) / resolveDateTimeFormat
 
 # Function: resolveDateTimeFormat()
 
@@ -20,7 +20,7 @@ Resolves the locale and collation options that are used to format a `Date`.
 ## Example
 
 ```ts
-import { resolveDateTimeFormat } from '@sumup/intl';
+import { resolveDateTimeFormat } from '@sumup-oss/intl';
 
 resolveDateTimeFormat();
 // {
@@ -65,4 +65,4 @@ In runtimes that don't support the `Intl.DateTimeFormat.resolvedOptions` API,
 
 ## Defined in
 
-[lib/date-time-format/index.ts:278](https://github.com/sumup-oss/intl-js/blob/bf12d9748d4eb6f626123d2996c1c2cbd2c253d2/src/lib/date-time-format/index.ts#L278)
+[lib/date-time-format/index.ts:278](https://github.com/sumup-oss/intl-js/blob/ae93e19cf675f287d85f99230c156c4989de8685/src/lib/date-time-format/index.ts#L278)

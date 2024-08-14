@@ -1,4 +1,4 @@
-[@sumup/intl](../wiki/Home) / resolveNumberFormat
+[@sumup-oss/intl](../wiki/Home) / resolveNumberFormat
 
 # Function: resolveNumberFormat()
 
@@ -20,7 +20,7 @@ Resolves the locale and collation options that are used to format a number.
 ## Example
 
 ```ts
-import { resolveNumberFormat } from '@sumup/intl';
+import { resolveNumberFormat } from '@sumup-oss/intl';
 
 resolveNumberFormat();
 // {
@@ -80,4 +80,4 @@ In runtimes that don't support the `Intl.NumberFormat.resolvedOptions` API,
 
 ## Defined in
 
-[lib/number-format/index.ts:293](https://github.com/sumup-oss/intl-js/blob/bf12d9748d4eb6f626123d2996c1c2cbd2c253d2/src/lib/number-format/index.ts#L293)
+[lib/number-format/index.ts:293](https://github.com/sumup-oss/intl-js/blob/ae93e19cf675f287d85f99230c156c4989de8685/src/lib/number-format/index.ts#L293)
