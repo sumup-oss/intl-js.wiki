@@ -64,4 +64,4 @@ the date is localized and returned as a single string literal part.
 
 ## Defined in
 
-[lib/date-time-format/index.ts:208](https://github.com/sumup-oss/intl-js/blob/ae93e19cf675f287d85f99230c156c4989de8685/src/lib/date-time-format/index.ts#L208)
+[lib/date-time-format/index.ts:208](https://github.com/sumup-oss/intl-js/blob/112126e364f128d4640fcacfa8d19d7d1bc90a19/src/lib/date-time-format/index.ts#L208)
