@@ -4,27 +4,27 @@
 
 | Function | Description |
 | ------ | ------ |
-| [formatNumber](../wiki/Function.formatNumber) | - |
-| [formatNumberToParts](../wiki/Function.formatNumberToParts) | - |
-| [resolveNumberFormat](../wiki/Function.resolveNumberFormat) | - |
+| [formatNumber](../wiki/Function.formatNumber) | Formats a number with support for various [styles, units](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/NumberFormat#Using_style_and_unit), and [notations](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/NumberFormat#Using_notation). |
+| [formatNumberToParts](../wiki/Function.formatNumberToParts) | Formats a number with support for various [styles, units](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/NumberFormat#Using_style_and_unit), and [notations](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/NumberFormat#Using_notation). |
+| [resolveNumberFormat](../wiki/Function.resolveNumberFormat) | Resolves the locale and collation options that are used to format a number. |
 
 ## Currency
 
 | Function | Description |
 | ------ | ------ |
-| [formatCurrency](../wiki/Function.formatCurrency) | - |
-| [formatCurrencyToParts](../wiki/Function.formatCurrencyToParts) | - |
-| [resolveCurrencyFormat](../wiki/Function.resolveCurrencyFormat) | - |
+| [formatCurrency](../wiki/Function.formatCurrency) | Formats a number in the country's official currency with support for various [notations](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/NumberFormat#Using_notation). |
+| [formatCurrencyToParts](../wiki/Function.formatCurrencyToParts) | Formats a number in the country's official currency with support for various [notations](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/NumberFormat#Using_notation). |
+| [resolveCurrencyFormat](../wiki/Function.resolveCurrencyFormat) | Resolves the locale and collation options that are used to format a number in the country's official currency. |
 
 ## Date & Time
 
 | Function | Description |
 | ------ | ------ |
-| [formatDateTime](../wiki/Function.formatDateTime) | - |
+| [formatDateTime](../wiki/Function.formatDateTime) | Formats a `Date` with support for various [date](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/DateTimeFormat/DateTimeFormat#datestyle) and [time](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/DateTimeFormat/DateTimeFormat#timestyle) styles. |
 | [formatDate](../wiki/Function.formatDate) | Formats a `Date` with support for various [date styles](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/DateTimeFormat/DateTimeFormat#datestyle). |
 | [formatTime](../wiki/Function.formatTime) | Formats a `Date` with support for various [time styles](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/DateTimeFormat/DateTimeFormat#datestyle). |
-| [formatDateTimeToParts](../wiki/Function.formatDateTimeToParts) | - |
-| [resolveDateTimeFormat](../wiki/Function.resolveDateTimeFormat) | - |
+| [formatDateTimeToParts](../wiki/Function.formatDateTimeToParts) | Formats a `Date` to parts with support for various [date](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/DateTimeFormat/DateTimeFormat#datestyle) and [time](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/DateTimeFormat/DateTimeFormat#timestyle) styles. |
+| [resolveDateTimeFormat](../wiki/Function.resolveDateTimeFormat) | Resolves the locale and collation options that are used to format a `Date`. |
 
 ## Other
 
