@@ -65,4 +65,4 @@ In runtimes that don't support the `Intl.DateTimeFormat.resolvedOptions` API,
 
 ## Defined in
 
-[lib/date-time-format/index.ts:278](https://github.com/sumup-oss/intl-js/blob/059d110dd3bda4b338841bb74ed438c4a78d98aa/src/lib/date-time-format/index.ts#L278)
+[lib/date-time-format/index.ts:278](https://github.com/sumup-oss/intl-js/blob/1b19c977a44c4ecf69df9e43afa70628a2a79d6c/src/lib/date-time-format/index.ts#L278)
