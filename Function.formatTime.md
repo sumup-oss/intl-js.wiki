@@ -43,4 +43,4 @@ approximated using fallback options.
 
 ## Defined in
 
-[lib/date-time-format/index.ts:113](https://github.com/sumup-oss/intl-js/blob/6dce3dbfd11a8b18641e6d291370286ab03e5bc7/src/lib/date-time-format/index.ts#L113)
+[lib/date-time-format/index.ts:113](https://github.com/sumup-oss/intl-js/blob/b1147e143b721a50b825d26042420765eebd6e74/src/lib/date-time-format/index.ts#L113)

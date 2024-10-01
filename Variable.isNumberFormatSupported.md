@@ -9,4 +9,4 @@ are supported by the runtime.
 
 ## Defined in
 
-[lib/number-format/intl.ts:24](https://github.com/sumup-oss/intl-js/blob/6dce3dbfd11a8b18641e6d291370286ab03e5bc7/src/lib/number-format/intl.ts#L24)
+[lib/number-format/intl.ts:24](https://github.com/sumup-oss/intl-js/blob/b1147e143b721a50b825d26042420765eebd6e74/src/lib/number-format/intl.ts#L24)
