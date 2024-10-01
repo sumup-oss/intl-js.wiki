@@ -61,4 +61,4 @@ the number is localized and returned as a single integer part.
 
 ## Defined in
 
-[lib/number-format/index.ts:153](https://github.com/sumup-oss/intl-js/blob/c79b442dd3e920c413aac9aa4adbb2bbc2f6223e/src/lib/number-format/index.ts#L153)
+[lib/number-format/index.ts:153](https://github.com/sumup-oss/intl-js/blob/9b82a6fb286ec47abd1dc11b6fb94f3e9d8aed0f/src/lib/number-format/index.ts#L153)
