@@ -13,4 +13,4 @@ An object that maps a 2 char country code to its official 3 char currency code.
 
 ## Defined in
 
-[data/currencies.ts:22](https://github.com/sumup-oss/intl-js/blob/5338a7fc5969dd2dcdbf3c25e95e52074e00b431/src/data/currencies.ts#L22)
+[data/currencies.ts:22](https://github.com/sumup-oss/intl-js/blob/0503f58ff4c246a8095c865f0c5d5bba59343cca/src/data/currencies.ts#L22)
