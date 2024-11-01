@@ -9,4 +9,4 @@ Whether the `Intl`, `Intl.DateTimeFormat`, and
 
 ## Defined in
 
-[lib/date-time-format/intl.ts:39](https://github.com/sumup-oss/intl-js/blob/75b3f937b9476a70f08d179f6a1490b38ab24e5a/src/lib/date-time-format/intl.ts#L39)
+[lib/date-time-format/intl.ts:39](https://github.com/sumup-oss/intl-js/blob/136cc6a941795dd5029e2c7d1a251a45324051f9/src/lib/date-time-format/intl.ts#L39)
