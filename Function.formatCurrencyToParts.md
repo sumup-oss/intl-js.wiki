@@ -62,4 +62,4 @@ The COP and HUF currencies are formatted without decimals.
 
 ## Defined in
 
-[lib/number-format/index.ts:204](https://github.com/sumup-oss/intl-js/blob/0503f58ff4c246a8095c865f0c5d5bba59343cca/src/lib/number-format/index.ts#L204)
+[lib/number-format/index.ts:204](https://github.com/sumup-oss/intl-js/blob/90a10461a6ec5a0bf3c221104f57abd69e48769a/src/lib/number-format/index.ts#L204)
