@@ -9,8 +9,8 @@ An object that maps a 2 char country code to its official 3 char currency code.
 
 ## Index Signature
 
- \[`country`: `string`\]: `Currency`
+ \[`country`: `string`\]: `string`
 
 ## Defined in
 
-[data/currencies.ts:22](https://github.com/sumup-oss/intl-js/blob/3baf4488b6d81acb7d89047d691efd0368df973c/src/data/currencies.ts#L22)
+[data/currencies.ts:22](https://github.com/sumup-oss/intl-js/blob/eecec78e972f166723494b7645ab1747bcedaf11/src/data/currencies.ts#L22)

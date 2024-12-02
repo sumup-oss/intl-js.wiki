@@ -2,7 +2,7 @@
 
 # Function: formatDateTimeToParts()
 
-> **formatDateTimeToParts**(`date`, `locales`?, `options`?): (`DateTimeFormatPart` \| `object`)[]
+> **formatDateTimeToParts**(`date`, `locales`?, `options`?): (`DateTimeFormatPart` \| \{`type`: `"date"`;`value`: `string`; \})[]
 
 Formats a `Date` to parts with support for various
 [date](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/DateTimeFormat/DateTimeFormat#datestyle)
@@ -18,7 +18,7 @@ and [time](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Glo
 
 ## Returns
 
-(`DateTimeFormatPart` \| `object`)[]
+(`DateTimeFormatPart` \| \{`type`: `"date"`;`value`: `string`; \})[]
 
 ## Example
 
@@ -64,4 +64,4 @@ the date is localized and returned as a single string literal part.
 
 ## Defined in
 
-[lib/date-time-format/index.ts:213](https://github.com/sumup-oss/intl-js/blob/3baf4488b6d81acb7d89047d691efd0368df973c/src/lib/date-time-format/index.ts#L213)
+[lib/date-time-format/index.ts:213](https://github.com/sumup-oss/intl-js/blob/eecec78e972f166723494b7645ab1747bcedaf11/src/lib/date-time-format/index.ts#L213)
