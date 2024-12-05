@@ -38,4 +38,4 @@
 | [isDateTimeFormatToPartsSupported](../wiki/Variable.isDateTimeFormatToPartsSupported) | Whether the `Intl`, `Intl.DateTimeFormat`, and `Intl.DateTimeFormat.formatToParts` APIs are supported by the runtime. |
 | [isNumberFormatSupported](../wiki/Variable.isNumberFormatSupported) | Whether the `Intl` and `Intl.NumberFormat` APIs are supported by the runtime. |
 | [isNumberFormatToPartsSupported](../wiki/Variable.isNumberFormatToPartsSupported) | Whether the `Intl`, `Intl.NumberFormat`, and `Intl.NumberFormat.formatToParts` APIs are supported by the runtime. |
-| [isRelativeTimeFormatSupported](../wiki/Variable.isRelativeTimeFormatSupported) | Whether the `Intl` and `Intl.DateTimeFormat` APIs are supported by the runtime. |
+| [isRelativeTimeFormatSupported](../wiki/Variable.isRelativeTimeFormatSupported) | Whether the `Intl` and `Intl.RelativeTimeFormat` APIs are supported by the runtime. |
