@@ -25,6 +25,9 @@
 | [formatTime](../wiki/Function.formatTime) | Formats a `Date` with support for various [time styles](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/DateTimeFormat/DateTimeFormat#datestyle). |
 | [formatDateTimeToParts](../wiki/Function.formatDateTimeToParts) | Formats a `Date` to parts with support for various [date](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/DateTimeFormat/DateTimeFormat#datestyle) and [time](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/DateTimeFormat/DateTimeFormat#timestyle) styles. |
 | [resolveDateTimeFormat](../wiki/Function.resolveDateTimeFormat) | Resolves the locale and collation options that are used to format a `Date`. |
+| [formatRelativeTime](../wiki/Function.formatRelativeTime) | Formats a relative time with support for various [styles](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/RelativeTimeFormat/RelativeTimeFormat#style). |
+| [formatRelativeTimeToParts](../wiki/Function.formatRelativeTimeToParts) | Formats a relative time to parts with support for various [styles](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/RelativeTimeFormat/RelativeTimeFormat#style). |
+| [resolveRelativeTimeFormat](../wiki/Function.resolveRelativeTimeFormat) | Resolves the locale and collation options that are used to format a relative time. |
 
 ## Other
 
@@ -35,3 +38,4 @@
 | [isDateTimeFormatToPartsSupported](../wiki/Variable.isDateTimeFormatToPartsSupported) | Whether the `Intl`, `Intl.DateTimeFormat`, and `Intl.DateTimeFormat.formatToParts` APIs are supported by the runtime. |
 | [isNumberFormatSupported](../wiki/Variable.isNumberFormatSupported) | Whether the `Intl` and `Intl.NumberFormat` APIs are supported by the runtime. |
 | [isNumberFormatToPartsSupported](../wiki/Variable.isNumberFormatToPartsSupported) | Whether the `Intl`, `Intl.NumberFormat`, and `Intl.NumberFormat.formatToParts` APIs are supported by the runtime. |
+| [isRelativeTimeFormatSupported](../wiki/Variable.isRelativeTimeFormatSupported) | Whether the `Intl` and `Intl.DateTimeFormat` APIs are supported by the runtime. |

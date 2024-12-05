@@ -1,0 +1,41 @@
+[@sumup-oss/intl](../wiki/Home) / formatRelativeTime
+
+# Function: formatRelativeTime()
+
+> **formatRelativeTime**(`value`, `unit`, `locales`?, `options`?): `string`
+
+Formats a relative time with support for various [styles](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/RelativeTimeFormat/RelativeTimeFormat#style).
+
+## Parameters
+
+| Parameter | Type |
+| ------ | ------ |
+| `value` | `number` |
+| `unit` | `RelativeTimeFormatUnit` |
+| `locales`? | `string` \| `string`[] |
+| `options`? | `RelativeTimeFormatOptions` |
+
+## Returns
+
+`string`
+
+## Example
+
+```ts
+import { formatRelativeTime } from '@sumup-oss/intl';
+
+formatRelativeTime(1, 'day', 'de-DE'); // 'in 1 Tag'
+formatRelativeTime(7, 'years', ['pt-BR', 'pt']); // 'em 7 anos'
+formatRelativeTime(-5, 'months', 'en-GB', {
+  style: 'narrow',
+}); // '5 mo ago'
+```
+
+## Remarks
+
+In runtimes that don't support the `Intl.RelativeTimeFormat` API,
+the relative time is formatted using the `Intl.NumberFormat` API instead.
+
+## Defined in
+
+[lib/relative-time-format/index.ts:44](https://github.com/sumup-oss/intl-js/blob/3f2b3d4adc25b846ceb750041ec440e5124a04a8/src/lib/relative-time-format/index.ts#L44)
