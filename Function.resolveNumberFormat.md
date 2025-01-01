@@ -4,6 +4,8 @@
 
 > **resolveNumberFormat**(`locales`?, `options`?): `null` \| `NumberFormat`
 
+Defined in: [lib/number-format/index.ts:293](https://github.com/sumup-oss/intl-js/blob/235ea1a107a5bf7731fd78c63ab472dee6436b7b/src/lib/number-format/index.ts#L293)
+
 Resolves the locale and collation options that are used to format a number.
 
 ## Parameters
@@ -77,7 +79,3 @@ For convenience, `groupDelimiter` and`decimalDelimiter` are returned in
 
 In runtimes that don't support the `Intl.NumberFormat.resolvedOptions` API,
 `null` is returned.
-
-## Defined in
-
-[lib/number-format/index.ts:293](https://github.com/sumup-oss/intl-js/blob/8cba2e2bf0b7c53bae8efcd9e7d2d9367a78402a/src/lib/number-format/index.ts#L293)

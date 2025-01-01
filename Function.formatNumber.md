@@ -4,6 +4,8 @@
 
 > **formatNumber**(`value`, `locales`?, `options`?): `string`
 
+Defined in: [lib/number-format/index.ts:62](https://github.com/sumup-oss/intl-js/blob/235ea1a107a5bf7731fd78c63ab472dee6436b7b/src/lib/number-format/index.ts#L62)
+
 Formats a number with support for various
 [styles, units](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/NumberFormat#Using_style_and_unit),
 and [notations](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/NumberFormat#Using_notation).
@@ -38,7 +40,3 @@ formatNumber(16, 'en-GB', {
 
 In runtimes that don't support the `Intl.NumberFormat` API, the number is
 formatted using the `Number.toLocaleString` API.
-
-## Defined in
-
-[lib/number-format/index.ts:62](https://github.com/sumup-oss/intl-js/blob/8cba2e2bf0b7c53bae8efcd9e7d2d9367a78402a/src/lib/number-format/index.ts#L62)

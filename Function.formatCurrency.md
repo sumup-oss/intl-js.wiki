@@ -4,6 +4,8 @@
 
 > **formatCurrency**(`value`, `locales`?, `currency`?, `options`?): `string`
 
+Defined in: [lib/number-format/index.ts:87](https://github.com/sumup-oss/intl-js/blob/235ea1a107a5bf7731fd78c63ab472dee6436b7b/src/lib/number-format/index.ts#L87)
+
 Formats a number in the country's official currency
 with support for various [notations](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/NumberFormat#Using_notation).
 
@@ -36,7 +38,3 @@ In runtimes that don't support the `Intl.NumberFormat` API, the currency is
 formatted using the `Number.toLocaleString` API.
 
 The COP and HUF currencies are formatted without decimals.
-
-## Defined in
-
-[lib/number-format/index.ts:87](https://github.com/sumup-oss/intl-js/blob/8cba2e2bf0b7c53bae8efcd9e7d2d9367a78402a/src/lib/number-format/index.ts#L87)

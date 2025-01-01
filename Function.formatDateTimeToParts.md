@@ -2,7 +2,9 @@
 
 # Function: formatDateTimeToParts()
 
-> **formatDateTimeToParts**(`date`, `locales`?, `options`?): (`DateTimeFormatPart` \| \{`type`: `"date"`;`value`: `string`; \})[]
+> **formatDateTimeToParts**(`date`, `locales`?, `options`?): (`DateTimeFormatPart` \| \{ `type`: `"date"`; `value`: `string`; \})[]
+
+Defined in: [lib/date-time-format/index.ts:213](https://github.com/sumup-oss/intl-js/blob/235ea1a107a5bf7731fd78c63ab472dee6436b7b/src/lib/date-time-format/index.ts#L213)
 
 Formats a `Date` to parts with support for various
 [date](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/DateTimeFormat/DateTimeFormat#datestyle)
@@ -18,7 +20,7 @@ and [time](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Glo
 
 ## Returns
 
-(`DateTimeFormatPart` \| \{`type`: `"date"`;`value`: `string`; \})[]
+(`DateTimeFormatPart` \| \{ `type`: `"date"`; `value`: `string`; \})[]
 
 ## Example
 
@@ -61,7 +63,3 @@ formatDateTimeToParts(date, 'en-GB', {
 
 In runtimes that don't support the `Intl.DateTimeFormat.formatToParts` API,
 the date is localized and returned as a single string literal part.
-
-## Defined in
-
-[lib/date-time-format/index.ts:213](https://github.com/sumup-oss/intl-js/blob/8cba2e2bf0b7c53bae8efcd9e7d2d9367a78402a/src/lib/date-time-format/index.ts#L213)

@@ -4,6 +4,8 @@
 
 > **resolveRelativeTimeFormat**(`locales`?, `options`?): `null` \| `ResolvedRelativeTimeFormatOptions`
 
+Defined in: [lib/relative-time-format/index.ts:171](https://github.com/sumup-oss/intl-js/blob/235ea1a107a5bf7731fd78c63ab472dee6436b7b/src/lib/relative-time-format/index.ts#L171)
+
 Resolves the locale and collation options that are used to format a relative time.
 
 ## Parameters
@@ -51,7 +53,3 @@ resolveRelativeTimeFormat('en-GB', {
 
 In runtimes that don't support the `Intl.RelativeTimeFormat.resolvedOptions` API,
 `null` is returned.
-
-## Defined in
-
-[lib/relative-time-format/index.ts:171](https://github.com/sumup-oss/intl-js/blob/8cba2e2bf0b7c53bae8efcd9e7d2d9367a78402a/src/lib/relative-time-format/index.ts#L171)

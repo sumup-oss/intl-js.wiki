@@ -4,6 +4,8 @@
 
 > **resolveDateTimeFormat**(`locales`?, `options`?): `null` \| `ResolvedDateTimeFormatOptions`
 
+Defined in: [lib/date-time-format/index.ts:283](https://github.com/sumup-oss/intl-js/blob/235ea1a107a5bf7731fd78c63ab472dee6436b7b/src/lib/date-time-format/index.ts#L283)
+
 Resolves the locale and collation options that are used to format a `Date`.
 
 ## Parameters
@@ -62,7 +64,3 @@ resolveDateTimeFormat('en-GB', {
 
 In runtimes that don't support the `Intl.DateTimeFormat.resolvedOptions` API,
 `null` is returned.
-
-## Defined in
-
-[lib/date-time-format/index.ts:283](https://github.com/sumup-oss/intl-js/blob/8cba2e2bf0b7c53bae8efcd9e7d2d9367a78402a/src/lib/date-time-format/index.ts#L283)
