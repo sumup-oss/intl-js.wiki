@@ -4,7 +4,7 @@
 
 > **formatCurrencyToParts**(`value`, `locales`?, `currency`?, `options`?): `NumberFormatPart`[]
 
-Defined in: [lib/number-format/index.ts:204](https://github.com/sumup-oss/intl-js/blob/f2504265f3aeb8b48d6f3271d75c76c729d70f8d/src/lib/number-format/index.ts#L204)
+Defined in: [lib/number-format/index.ts:204](https://github.com/sumup-oss/intl-js/blob/bb73f82e1b1054aa5d342f18976422d2fa9ce3ea/src/lib/number-format/index.ts#L204)
 
 Formats a number in the country's official currency
 with support for various [notations](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/NumberFormat#Using_notation).
