@@ -4,7 +4,7 @@
 
 > **formatCurrency**(`value`, `locales`?, `currency`?, `options`?): `string`
 
-Defined in: [lib/number-format/index.ts:87](https://github.com/sumup-oss/intl-js/blob/981e453442f8deb0367de64972b26c819dc11be5/src/lib/number-format/index.ts#L87)
+Defined in: [lib/number-format/index.ts:87](https://github.com/sumup-oss/intl-js/blob/aed22197c51c2a66b3f0ec2be1521e94cfb29afb/src/lib/number-format/index.ts#L87)
 
 Formats a number in the country's official currency
 with support for various [notations](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/NumberFormat#Using_notation).
