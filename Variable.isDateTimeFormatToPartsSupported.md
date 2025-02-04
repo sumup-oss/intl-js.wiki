@@ -4,7 +4,7 @@
 
 > `const` **isDateTimeFormatToPartsSupported**: `boolean`
 
-Defined in: [lib/date-time-format/intl.ts:39](https://github.com/sumup-oss/intl-js/blob/6a183fd0c00ea057e4f4765900307f5cf0a6a18c/src/lib/date-time-format/intl.ts#L39)
+Defined in: [lib/date-time-format/intl.ts:39](https://github.com/sumup-oss/intl-js/blob/39307a7be661504f507c4f9ca02deb39d62c9fc6/src/lib/date-time-format/intl.ts#L39)
 
 Whether the `Intl`, `Intl.DateTimeFormat`, and
 `Intl.DateTimeFormat.formatToParts` APIs are supported by the runtime.
