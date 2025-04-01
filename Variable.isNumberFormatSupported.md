@@ -4,7 +4,7 @@
 
 > `const` **isNumberFormatSupported**: `boolean`
 
-Defined in: [lib/number-format/intl.ts:23](https://github.com/sumup-oss/intl-js/blob/e4321c76b70e25364edbb229f7dcfa39b557d1bf/src/lib/number-format/intl.ts#L23)
+Defined in: [lib/number-format/intl.ts:23](https://github.com/sumup-oss/intl-js/blob/d55c26662959445f0972fc97bd10f83aaa1113e5/src/lib/number-format/intl.ts#L23)
 
 Whether the `Intl` and `Intl.NumberFormat` APIs
 are supported by the runtime.
