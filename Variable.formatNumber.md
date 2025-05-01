@@ -2,9 +2,9 @@
 
 # Variable: formatNumber()
 
-> `const` **formatNumber**: (`value`, `locales`?, `options`?) => `string`
+> `const` **formatNumber**: (`value`, `locales?`, `options?`) => `string`
 
-Defined in: [lib/number-format/index.ts:62](https://github.com/sumup-oss/intl-js/blob/3fed01cc7e65c50864868b80e624c6ae3cf6489a/src/lib/number-format/index.ts#L62)
+Defined in: [lib/number-format/index.ts:62](https://github.com/sumup-oss/intl-js/blob/c9afe038a0e0ff40e66dc67a4d3c154c669c7a9a/src/lib/number-format/index.ts#L62)
 
 Formats a number with support for various
 [styles, units](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/NumberFormat#Using_style_and_unit),
@@ -15,8 +15,8 @@ and [notations](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Referenc
 | Parameter | Type |
 | ------ | ------ |
 | `value` | `number` |
-| `locales`? | `string` \| `string`[] |
-| `options`? | `NumberFormatOptions` |
+| `locales?` | `string` \| `string`[] |
+| `options?` | `NumberFormatOptions` |
 
 ## Returns
 

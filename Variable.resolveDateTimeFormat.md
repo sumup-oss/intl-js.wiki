@@ -2,9 +2,9 @@
 
 # Variable: resolveDateTimeFormat()
 
-> `const` **resolveDateTimeFormat**: (`locales`?, `options`?) => `null` \| `ResolvedDateTimeFormatOptions`
+> `const` **resolveDateTimeFormat**: (`locales?`, `options?`) => `null` \| `ResolvedDateTimeFormatOptions`
 
-Defined in: [lib/date-time-format/index.ts:283](https://github.com/sumup-oss/intl-js/blob/3fed01cc7e65c50864868b80e624c6ae3cf6489a/src/lib/date-time-format/index.ts#L283)
+Defined in: [lib/date-time-format/index.ts:283](https://github.com/sumup-oss/intl-js/blob/c9afe038a0e0ff40e66dc67a4d3c154c669c7a9a/src/lib/date-time-format/index.ts#L283)
 
 Resolves the locale and collation options that are used to format a `Date`.
 
@@ -12,8 +12,8 @@ Resolves the locale and collation options that are used to format a `Date`.
 
 | Parameter | Type |
 | ------ | ------ |
-| `locales`? | `string` \| `string`[] |
-| `options`? | `DateTimeFormatOptions` |
+| `locales?` | `string` \| `string`[] |
+| `options?` | `DateTimeFormatOptions` |
 
 ## Returns
 

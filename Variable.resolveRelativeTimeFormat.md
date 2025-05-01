@@ -2,9 +2,9 @@
 
 # Variable: resolveRelativeTimeFormat()
 
-> `const` **resolveRelativeTimeFormat**: (`locales`?, `options`?) => `null` \| `ResolvedRelativeTimeFormatOptions`
+> `const` **resolveRelativeTimeFormat**: (`locales?`, `options?`) => `null` \| `ResolvedRelativeTimeFormatOptions`
 
-Defined in: [lib/relative-time-format/index.ts:171](https://github.com/sumup-oss/intl-js/blob/3fed01cc7e65c50864868b80e624c6ae3cf6489a/src/lib/relative-time-format/index.ts#L171)
+Defined in: [lib/relative-time-format/index.ts:171](https://github.com/sumup-oss/intl-js/blob/c9afe038a0e0ff40e66dc67a4d3c154c669c7a9a/src/lib/relative-time-format/index.ts#L171)
 
 Resolves the locale and collation options that are used to format a relative time.
 
@@ -12,8 +12,8 @@ Resolves the locale and collation options that are used to format a relative tim
 
 | Parameter | Type |
 | ------ | ------ |
-| `locales`? | `string` \| `string`[] |
-| `options`? | `RelativeTimeFormatOptions` |
+| `locales?` | `string` \| `string`[] |
+| `options?` | `RelativeTimeFormatOptions` |
 
 ## Returns
 

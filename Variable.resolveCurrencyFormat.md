@@ -2,9 +2,9 @@
 
 # Variable: resolveCurrencyFormat()
 
-> `const` **resolveCurrencyFormat**: (`locales`?, `currency`?, `options`?) => `null` \| `NumberFormat`
+> `const` **resolveCurrencyFormat**: (`locales?`, `currency?`, `options?`) => `null` \| `NumberFormat`
 
-Defined in: [lib/number-format/index.ts:368](https://github.com/sumup-oss/intl-js/blob/3fed01cc7e65c50864868b80e624c6ae3cf6489a/src/lib/number-format/index.ts#L368)
+Defined in: [lib/number-format/index.ts:368](https://github.com/sumup-oss/intl-js/blob/c9afe038a0e0ff40e66dc67a4d3c154c669c7a9a/src/lib/number-format/index.ts#L368)
 
 Resolves the locale and collation options that are used to format a number
 in the country's official currency.
@@ -13,9 +13,9 @@ in the country's official currency.
 
 | Parameter | Type |
 | ------ | ------ |
-| `locales`? | `string` \| `string`[] |
-| `currency`? | `string` |
-| `options`? | `NumberFormatOptions` |
+| `locales?` | `string` \| `string`[] |
+| `currency?` | `string` |
+| `options?` | `NumberFormatOptions` |
 
 ## Returns
 

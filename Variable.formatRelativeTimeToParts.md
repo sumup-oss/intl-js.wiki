@@ -2,9 +2,9 @@
 
 # Variable: formatRelativeTimeToParts()
 
-> `const` **formatRelativeTimeToParts**: (`value`, `unit`, `locales`?, `options`?) => `RelativeTimeFormatPart`[]
+> `const` **formatRelativeTimeToParts**: (`value`, `unit`, `locales?`, `options?`) => `RelativeTimeFormatPart`[]
 
-Defined in: [lib/relative-time-format/index.ts:97](https://github.com/sumup-oss/intl-js/blob/3fed01cc7e65c50864868b80e624c6ae3cf6489a/src/lib/relative-time-format/index.ts#L97)
+Defined in: [lib/relative-time-format/index.ts:97](https://github.com/sumup-oss/intl-js/blob/c9afe038a0e0ff40e66dc67a4d3c154c669c7a9a/src/lib/relative-time-format/index.ts#L97)
 
 Formats a relative time to parts with support for various [styles](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/RelativeTimeFormat/RelativeTimeFormat#style).
 
@@ -14,8 +14,8 @@ Formats a relative time to parts with support for various [styles](https://devel
 | ------ | ------ |
 | `value` | `number` |
 | `unit` | `RelativeTimeFormatUnit` |
-| `locales`? | `string` \| `string`[] |
-| `options`? | `RelativeTimeFormatOptions` |
+| `locales?` | `string` \| `string`[] |
+| `options?` | `RelativeTimeFormatOptions` |
 
 ## Returns
 

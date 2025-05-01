@@ -2,9 +2,9 @@
 
 # Function: formatTime()
 
-> **formatTime**(`date`, `locales`?, `timeStyle`?): `string`
+> **formatTime**(`date`, `locales?`, `timeStyle?`): `string`
 
-Defined in: [lib/date-time-format/index.ts:118](https://github.com/sumup-oss/intl-js/blob/3fed01cc7e65c50864868b80e624c6ae3cf6489a/src/lib/date-time-format/index.ts#L118)
+Defined in: [lib/date-time-format/index.ts:118](https://github.com/sumup-oss/intl-js/blob/c9afe038a0e0ff40e66dc67a4d3c154c669c7a9a/src/lib/date-time-format/index.ts#L118)
 
 Formats a `Date` with support for various
 [time styles](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/DateTimeFormat/DateTimeFormat#datestyle).
@@ -14,8 +14,8 @@ Formats a `Date` with support for various
 | Parameter | Type | Default value |
 | ------ | ------ | ------ |
 | `date` | `FormattableTime` | `undefined` |
-| `locales`? | `string` \| `string`[] | `undefined` |
-| `timeStyle`? | `undefined` \| `"short"` \| `"long"` \| `"full"` \| `"medium"` | `'short'` |
+| `locales?` | `string` \| `string`[] | `undefined` |
+| `timeStyle?` | `undefined` \| `"short"` \| `"long"` \| `"full"` \| `"medium"` | `'short'` |
 
 ## Returns
 
