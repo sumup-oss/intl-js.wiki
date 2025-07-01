@@ -4,7 +4,7 @@
 
 > `const` **CURRENCIES**: `object`
 
-Defined in: [data/currencies.ts:22](https://github.com/sumup-oss/intl-js/blob/dc69c4018f65b8cd7247a987b3cb868b6093dfd1/src/data/currencies.ts#L22)
+Defined in: [data/currencies.ts:22](https://github.com/sumup-oss/intl-js/blob/832add8f1d6a11d2a989ddb50d2b5f41768b7089/src/data/currencies.ts#L22)
 
 An object that maps a 2 char country code to its official 3 char currency code.
 [View all supported countries](https://github.com/sumup-oss/intl-js/blob/main/src/data/currencies.ts).
