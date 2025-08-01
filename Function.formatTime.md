@@ -4,7 +4,7 @@
 
 > **formatTime**(`date`, `locales?`, `timeStyle?`): `string`
 
-Defined in: [lib/date-time-format/index.ts:118](https://github.com/sumup-oss/intl-js/blob/746c5ee3f640e7789fbbc4edc416886dae306e7f/src/lib/date-time-format/index.ts#L118)
+Defined in: [lib/date-time-format/index.ts:118](https://github.com/sumup-oss/intl-js/blob/c82259b59eef1c53940765809aea753ef95fcc03/src/lib/date-time-format/index.ts#L118)
 
 Formats a `Date` with support for various
 [time styles](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/DateTimeFormat/DateTimeFormat#datestyle).
