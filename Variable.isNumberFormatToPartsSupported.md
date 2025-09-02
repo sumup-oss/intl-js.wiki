@@ -4,7 +4,7 @@
 
 > `const` **isNumberFormatToPartsSupported**: `boolean`
 
-Defined in: [lib/number-format/intl.ts:37](https://github.com/sumup-oss/intl-js/blob/d1deaaf1d0fb1e9f2d17237580549acc16dcdf62/src/lib/number-format/intl.ts#L37)
+Defined in: [lib/number-format/intl.ts:37](https://github.com/sumup-oss/intl-js/blob/e60b8c7b99a8eb3643435328c24ecdf7d0be1eb1/src/lib/number-format/intl.ts#L37)
 
 Whether the `Intl`, `Intl.NumberFormat`, and
 `Intl.NumberFormat.formatToParts` APIs are supported by the runtime.
