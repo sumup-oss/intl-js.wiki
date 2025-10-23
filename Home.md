@@ -33,7 +33,7 @@
 
 | Variable | Description |
 | ------ | ------ |
-| [CURRENCIES](../wiki/Variable.CURRENCIES) | An object that maps a 2 char country code to its official 3 char currency code. [View all supported countries](https://github.com/sumup-oss/intl-js/blob/main/src/data/currencies.ts). |
+| [~~CURRENCIES~~](../wiki/Variable.CURRENCIES) | - |
 | [isDateTimeFormatSupported](../wiki/Variable.isDateTimeFormatSupported) | Whether the `Intl` and `Intl.DateTimeFormat` APIs are supported by the runtime. |
 | [isDateTimeFormatToPartsSupported](../wiki/Variable.isDateTimeFormatToPartsSupported) | Whether the `Intl`, `Intl.DateTimeFormat`, and `Intl.DateTimeFormat.formatToParts` APIs are supported by the runtime. |
 | [isNumberFormatSupported](../wiki/Variable.isNumberFormatSupported) | Whether the `Intl` and `Intl.NumberFormat` APIs are supported by the runtime. |

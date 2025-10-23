@@ -1,14 +1,19 @@
 [@sumup-oss/intl](../wiki/Home) / CURRENCIES
 
-# Variable: CURRENCIES
+# ~~Variable: CURRENCIES~~
 
 > `const` **CURRENCIES**: `object`
 
-Defined in: [data/currencies.ts:22](https://github.com/sumup-oss/intl-js/blob/10040c37fa002fd955c449dfa2fd6a3b5ccdc03f/src/data/currencies.ts#L22)
-
-An object that maps a 2 char country code to its official 3 char currency code.
-[View all supported countries](https://github.com/sumup-oss/intl-js/blob/main/src/data/currencies.ts).
+Defined in: [data/currencies.ts:25](https://github.com/sumup-oss/intl-js/blob/2dad98bbfc76e597f492d49f9ecb9645af81e63d/src/data/currencies.ts#L25)
 
 ## Index Signature
 
 \[`country`: `string`\]: `string`
+
+## Deprecated
+
+The currencies data is outdated and will be removed in a future
+version.
+
+An object that maps a 2 char country code to its official 3 char currency code.
+[View all supported countries](https://github.com/sumup-oss/intl-js/blob/main/src/data/currencies.ts).
