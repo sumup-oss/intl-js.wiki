@@ -2,9 +2,9 @@
 
 # Variable: resolveNumberFormat()
 
-> `const` **resolveNumberFormat**: (`locales?`, `options?`) => `null` \| `NumberFormat`
+> `const` **resolveNumberFormat**: (`locales?`, `options?`) => `NumberFormat` \| `null`
 
-Defined in: [lib/number-format/index.ts:287](https://github.com/sumup-oss/intl-js/blob/90b253854ae8e30c8b520e1749feb069f5230c20/src/lib/number-format/index.ts#L287)
+Defined in: [lib/number-format/index.ts:287](https://github.com/sumup-oss/intl-js/blob/68d95acf0b5abf3f07e918f01c4bf37d7b288913/src/lib/number-format/index.ts#L287)
 
 Resolves the locale and collation options that are used to format a number.
 
@@ -17,7 +17,7 @@ Resolves the locale and collation options that are used to format a number.
 
 ## Returns
 
-`null` \| `NumberFormat`
+`NumberFormat` \| `null`
 
 ## Example
 
