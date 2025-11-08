@@ -4,9 +4,9 @@
 
 > **formatDate**(`date`, `locales?`, `dateStyle?`): `string`
 
-Defined in: [lib/date-time-format/index.ts:86](https://github.com/sumup-oss/intl-js/blob/7765efb0f5aabeccd005210a666d995b5b7b94db/src/lib/date-time-format/index.ts#L86)
+Defined in: [lib/date-time-format/index.ts:91](https://github.com/sumup-oss/intl-js/blob/29cf3508cf716024da3873215496e39b399b50d5/src/lib/date-time-format/index.ts#L91)
 
-Formats a `Date` with support for various
+Formats a date with support for various
 [date styles](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/DateTimeFormat/DateTimeFormat#datestyle).
 
 ## Parameters
@@ -26,7 +26,7 @@ Formats a `Date` with support for various
 ```ts
 import { formatDate } from '@sumup-oss/intl';
 
-const date = new Date(2000, 1, 1);
+const date = new Temporal.PlainDate(2000, 2, 1);
 const locale = 'en-GB';
 
 formatDate(date, locale, 'short'); // '01/02/2000'

@@ -4,9 +4,9 @@
 
 > `const` **formatDateTime**: (`date`, `locales?`, `options?`) => `string`
 
-Defined in: [lib/date-time-format/index.ts:60](https://github.com/sumup-oss/intl-js/blob/7765efb0f5aabeccd005210a666d995b5b7b94db/src/lib/date-time-format/index.ts#L60)
+Defined in: [lib/date-time-format/index.ts:65](https://github.com/sumup-oss/intl-js/blob/29cf3508cf716024da3873215496e39b399b50d5/src/lib/date-time-format/index.ts#L65)
 
-Formats a `Date` with support for various
+Formats a datetime with support for various
 [date](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/DateTimeFormat/DateTimeFormat#datestyle)
 and [time](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/DateTimeFormat/DateTimeFormat#timestyle) styles.
 
@@ -27,9 +27,9 @@ and [time](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Glo
 ```ts
 import { formatDateTime } from '@sumup-oss/intl';
 
-formatDateTime(new Date(2000, 1, 1), 'de-DE'); // '1.2.2000'
-formatDateTime(new Date(2000, 1, 1), ['ban', 'id']); // '1/2/2000'
-formatDateTime(new Date(2000, 1, 1, 12, 30), 'en-GB', {
+formatDateTime(new Temporal.PlainDate(2000, 2, 1), 'de-DE'); // '1.2.2000'
+formatDateTime(new Temporal.PlainDate(2000, 2, 1), ['ban', 'id']); // '1/2/2000'
+formatDateTime(new Temporal.PlainDate(2000, 2, 1, 12, 30), 'en-GB', {
   year: 'numeric',
   month: 'short',
   day: 'numeric',
@@ -40,7 +40,7 @@ formatDateTime(new Date(2000, 1, 1, 12, 30), 'en-GB', {
 
 ## Remarks
 
-In runtimes that don't support the `Intl.DateTimeFormat` API, the date is
+In runtimes that don't support the `Intl.DateTimeFormat` API, the datetime is
 formatted using the `Date.toLocale(Date|Time)String` API.
 
 In runtimes that don't support the `dateStyle` and `timeStyle` options, the
