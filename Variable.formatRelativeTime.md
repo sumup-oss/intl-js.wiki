@@ -4,7 +4,7 @@
 
 > `const` **formatRelativeTime**: (`value`, `unit`, `locales?`, `options?`) => `string`
 
-Defined in: [lib/relative-time-format/index.ts:44](https://github.com/sumup-oss/intl-js/blob/403519a4cda882f2d64c7e521c3cfb62b0f30d96/src/lib/relative-time-format/index.ts#L44)
+Defined in: [lib/relative-time-format/index.ts:44](https://github.com/sumup-oss/intl-js/blob/c1c6327a3b9e29d8b24490a73be3c434e976d94e/src/lib/relative-time-format/index.ts#L44)
 
 Formats a relative time with support for various [styles](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/RelativeTimeFormat/RelativeTimeFormat#style).
 
