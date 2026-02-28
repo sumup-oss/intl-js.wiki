@@ -4,7 +4,7 @@
 
 > `const` **formatNumber**: (`value`, `locales?`, `options?`) => `string`
 
-Defined in: [lib/number-format/index.ts:62](https://github.com/sumup-oss/intl-js/blob/c1c6327a3b9e29d8b24490a73be3c434e976d94e/src/lib/number-format/index.ts#L62)
+Defined in: [lib/number-format/index.ts:62](https://github.com/sumup-oss/intl-js/blob/a607419ddd3de418ba28765305bc5df218df65fa/src/lib/number-format/index.ts#L62)
 
 Formats a number with support for various
 [styles, units](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/NumberFormat#Using_style_and_unit),
