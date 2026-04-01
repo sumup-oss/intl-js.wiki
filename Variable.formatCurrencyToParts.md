@@ -1,10 +1,10 @@
 [@sumup-oss/intl](../wiki/Home) / formatCurrencyToParts
 
-# Variable: formatCurrencyToParts()
+# Variable: formatCurrencyToParts
 
 > `const` **formatCurrencyToParts**: (`value`, `locales?`, `currency?`, `options?`) => `NumberFormatPart`[]
 
-Defined in: [lib/number-format/index.ts:200](https://github.com/sumup-oss/intl-js/blob/74865c92670845a48375c700f44ab803589e3ff6/src/lib/number-format/index.ts#L200)
+Defined in: [lib/number-format/index.ts:200](https://github.com/sumup-oss/intl-js/blob/5b3e36601bc2c1f7739a44e341c7bf573ea0bc78/src/lib/number-format/index.ts#L200)
 
 Formats a number in the country's official currency
 with support for various [notations](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/NumberFormat#Using_notation).

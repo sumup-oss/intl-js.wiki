@@ -1,10 +1,10 @@
 [@sumup-oss/intl](../wiki/Home) / resolveNumberFormat
 
-# Variable: resolveNumberFormat()
+# Variable: resolveNumberFormat
 
 > `const` **resolveNumberFormat**: (`locales?`, `options?`) => `NumberFormat` \| `null`
 
-Defined in: [lib/number-format/index.ts:287](https://github.com/sumup-oss/intl-js/blob/74865c92670845a48375c700f44ab803589e3ff6/src/lib/number-format/index.ts#L287)
+Defined in: [lib/number-format/index.ts:287](https://github.com/sumup-oss/intl-js/blob/5b3e36601bc2c1f7739a44e341c7bf573ea0bc78/src/lib/number-format/index.ts#L287)
 
 Resolves the locale and collation options that are used to format a number.
 
