@@ -4,7 +4,7 @@
 
 > `const` **formatDateTimeRange**: (`startDate`, `endDate`, `locales?`, `options?`) => `string`
 
-Defined in: [lib/date-time-format/index.ts:260](https://github.com/sumup-oss/intl-js/blob/bec513b1a8df783d5c0984226fbcf85f625d15a9/src/lib/date-time-format/index.ts#L260)
+Defined in: [lib/date-time-format/index.ts:260](https://github.com/sumup-oss/intl-js/blob/fc99b8893112a66cc4008548e232915fb99ff1df/src/lib/date-time-format/index.ts#L260)
 
 Formats a datetime range with support for various
 [date](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/DateTimeFormat/DateTimeFormat#datestyle)
