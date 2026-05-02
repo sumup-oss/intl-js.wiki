@@ -2,9 +2,9 @@
 
 # Variable: formatNumberToParts
 
-> `const` **formatNumberToParts**: (`value`, `locales?`, `options?`) => `NumberFormatPart`[]
+> `const` **formatNumberToParts**: (`value`, ...`args`) => `NumberFormatPart`[]
 
-Defined in: [lib/number-format/index.ts:150](https://github.com/sumup-oss/intl-js/blob/fc99b8893112a66cc4008548e232915fb99ff1df/src/lib/number-format/index.ts#L150)
+Defined in: [lib/number-format/index.ts:140](https://github.com/sumup-oss/intl-js/blob/1ac0ea8a3daca65a9124bb9cb896e205e2260cae/src/lib/number-format/index.ts#L140)
 
 Formats a number with support for various
 [styles, units](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/NumberFormat#Using_style_and_unit),
@@ -15,8 +15,7 @@ and [notations](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Referenc
 | Parameter | Type |
 | ------ | ------ |
 | `value` | `number` |
-| `locales?` | `string` \| `string`[] |
-| `options?` | `NumberFormatOptions` |
+| ...`args` | \[`string` \| `string`[], `NumberFormatOptions`\] |
 
 ## Returns
 

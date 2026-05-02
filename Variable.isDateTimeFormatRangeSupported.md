@@ -4,7 +4,7 @@
 
 > `const` **isDateTimeFormatRangeSupported**: `boolean`
 
-Defined in: [lib/date-time-format/intl.ts:51](https://github.com/sumup-oss/intl-js/blob/fc99b8893112a66cc4008548e232915fb99ff1df/src/lib/date-time-format/intl.ts#L51)
+Defined in: [lib/date-time-format/intl.ts:51](https://github.com/sumup-oss/intl-js/blob/1ac0ea8a3daca65a9124bb9cb896e205e2260cae/src/lib/date-time-format/intl.ts#L51)
 
 Whether the `Intl`, `Intl.DateTimeFormat`, and
 `Intl.DateTimeFormat.formatRange` APIs are supported by the runtime.

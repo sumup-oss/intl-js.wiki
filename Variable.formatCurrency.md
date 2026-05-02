@@ -2,9 +2,9 @@
 
 # Variable: formatCurrency
 
-> `const` **formatCurrency**: (`value`, `locales?`, `currency?`, `options?`) => `string`
+> `const` **formatCurrency**: (`value`, ...`args`) => `string`
 
-Defined in: [lib/number-format/index.ts:87](https://github.com/sumup-oss/intl-js/blob/fc99b8893112a66cc4008548e232915fb99ff1df/src/lib/number-format/index.ts#L87)
+Defined in: [lib/number-format/index.ts:82](https://github.com/sumup-oss/intl-js/blob/1ac0ea8a3daca65a9124bb9cb896e205e2260cae/src/lib/number-format/index.ts#L82)
 
 Formats a number in the country's official currency
 with support for various [notations](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/NumberFormat#Using_notation).
@@ -14,9 +14,7 @@ with support for various [notations](https://developer.mozilla.org/en-US/docs/We
 | Parameter | Type |
 | ------ | ------ |
 | `value` | `number` |
-| `locales?` | `string` \| `string`[] |
-| `currency?` | `string` |
-| `options?` | `NumberFormatOptions` |
+| ...`args` | \[`string` \| `string`[], `string`, `NumberFormatOptions`\] |
 
 ## Returns
 
