@@ -4,18 +4,18 @@
 
 > `const` **formatRelativeTimeToParts**: (`value`, `unit`, `locales?`, `options?`) => `RelativeTimeFormatPart`[]
 
-Defined in: [lib/relative-time-format/index.ts:97](https://github.com/sumup-oss/intl-js/blob/182c1bff0d61188d13c8aef23950eacabf4fd552/src/lib/relative-time-format/index.ts#L97)
+Defined in: [lib/relative-time-format/index.ts:109](https://github.com/sumup-oss/intl-js/blob/54da1ee79c32484360268503fb962140c9eb1e9c/src/lib/relative-time-format/index.ts#L109)
 
 Formats a relative time to parts with support for various [styles](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/RelativeTimeFormat/RelativeTimeFormat#style).
 
 ## Parameters
 
-| Parameter | Type |
-| ------ | ------ |
-| `value` | `number` |
-| `unit` | `RelativeTimeFormatUnit` |
-| `locales?` | `string` \| `string`[] |
-| `options?` | `RelativeTimeFormatOptions` |
+| Parameter | Type | Description |
+| ------ | ------ | ------ |
+| `value` | `number` | - |
+| `unit` | `RelativeTimeFormatUnit` | - |
+| `locales?` | `string` \| `string`[] | Formatting locale. Omitting this is deprecated and will become required in a future major version. When omitted, formatting uses the runtime default (browser or server locale), which may not match your user. |
+| `options?` | `RelativeTimeFormatOptions` | - |
 
 ## Returns
 

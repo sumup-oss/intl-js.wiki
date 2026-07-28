@@ -4,10 +4,10 @@
 
 > `const` **resolveCurrencyFormat**: (...`args`) => `NumberFormat` \| `null`
 
-Defined in: [lib/number-format/index.ts:337](https://github.com/sumup-oss/intl-js/blob/182c1bff0d61188d13c8aef23950eacabf4fd552/src/lib/number-format/index.ts#L337)
+Defined in: [lib/number-format/index.ts:383](https://github.com/sumup-oss/intl-js/blob/54da1ee79c32484360268503fb962140c9eb1e9c/src/lib/number-format/index.ts#L383)
 
-Resolves the locale and collation options that are used to format a number
-in the country's official currency.
+Resolves the locale and collation options that are used to format a currency
+value.
 
 ## Parameters
 
@@ -24,7 +24,7 @@ in the country's official currency.
 ```ts
 import { resolveCurrencyFormat } from '@sumup-oss/intl';
 
-resolveCurrencyFormat();
+resolveCurrencyFormat('en-US', 'USD');
 // {
 //   'locale': 'en-US',
 //   'numberingSystem': 'latn',
@@ -41,7 +41,7 @@ resolveCurrencyFormat();
 //   'currencyPosition': 'prefix',
 // }
 
-resolveCurrencyFormat('ja-JP');
+resolveCurrencyFormat('ja-JP', 'JPY');
 // {
 //   'locale': 'ja-JP',
 //   'numberingSystem': 'latn',
@@ -58,7 +58,7 @@ resolveCurrencyFormat('ja-JP');
 //   'currencyPosition': 'prefix',
 // }
 
-resolveCurrencyFormat('en-GB', { currencyDisplay: 'name' });
+resolveCurrencyFormat('en-GB', 'GBP', { currencyDisplay: 'name' });
 // {
 //   'locale': 'en-GB',
 //   'numberingSystem': 'latn',
@@ -77,6 +77,9 @@ resolveCurrencyFormat('en-GB', { currencyDisplay: 'name' });
 ```
 
 ## Remarks
+
+When `currency` is omitted, it is inferred from the locale's region. This behavior
+is deprecated — always pass an explicit currency code.
 
 For convenience, `groupDelimiter`,`decimalDelimiter`, `currencySymbol`, and
 `currencyPosition` are returned in addition to the

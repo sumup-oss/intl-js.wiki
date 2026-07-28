@@ -12,9 +12,9 @@
 
 | Variable | Description |
 | ------ | ------ |
-| [formatCurrency](../wiki/Variable.formatCurrency) | Formats a number in the country's official currency with support for various [notations](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/NumberFormat#Using_notation). |
-| [formatCurrencyToParts](../wiki/Variable.formatCurrencyToParts) | Formats a number in the country's official currency with support for various [notations](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/NumberFormat#Using_notation). |
-| [resolveCurrencyFormat](../wiki/Variable.resolveCurrencyFormat) | Resolves the locale and collation options that are used to format a number in the country's official currency. |
+| [formatCurrency](../wiki/Variable.formatCurrency) | Formats a number as currency with support for various [notations](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/NumberFormat#Using_notation). |
+| [formatCurrencyToParts](../wiki/Variable.formatCurrencyToParts) | Formats a number as currency to parts with support for various [notations](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/NumberFormat#Using_notation). |
+| [resolveCurrencyFormat](../wiki/Variable.resolveCurrencyFormat) | Resolves the locale and collation options that are used to format a currency value. |
 
 ## Date & Time
 

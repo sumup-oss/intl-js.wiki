@@ -4,10 +4,10 @@
 
 > `const` **formatCurrencyToParts**: (`value`, ...`args`) => `NumberFormatPart`[]
 
-Defined in: [lib/number-format/index.ts:184](https://github.com/sumup-oss/intl-js/blob/182c1bff0d61188d13c8aef23950eacabf4fd552/src/lib/number-format/index.ts#L184)
+Defined in: [lib/number-format/index.ts:214](https://github.com/sumup-oss/intl-js/blob/54da1ee79c32484360268503fb962140c9eb1e9c/src/lib/number-format/index.ts#L214)
 
-Formats a number in the country's official currency
-with support for various [notations](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/NumberFormat#Using_notation).
+Formats a number as currency to parts with support for various
+[notations](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/NumberFormat#Using_notation).
 
 ## Parameters
 
@@ -25,7 +25,7 @@ with support for various [notations](https://developer.mozilla.org/en-US/docs/We
 ```ts
 import { formatCurrencyToParts } from '@sumup-oss/intl';
 
-formatCurrencyToParts(12345.67, 'de-DE');
+formatCurrencyToParts(12345.67, 'de-DE', 'EUR');
 // [
 //   { type: "integer", value: "12" },
 //   { type: "group", value: "." },
@@ -43,7 +43,7 @@ formatCurrencyToParts(-89, 'ja-JP', 'JPY');
 //   { type: "integer", value: "89" },
 // ]
 
-formatCurrencyToParts(16, 'en-GB', null, { currencyDisplay: 'name' });
+formatCurrencyToParts(16, 'en-GB', 'GBP', { currencyDisplay: 'name' });
 // [
 //   { type: "integer", value: "16" },
 //   { type: "decimal", value: "." },
@@ -54,6 +54,9 @@ formatCurrencyToParts(16, 'en-GB', null, { currencyDisplay: 'name' });
 ```
 
 ## Remarks
+
+When `currency` is omitted, it is inferred from the locale's region. This behavior
+is deprecated — always pass an explicit currency code.
 
 In runtimes that don't support the `Intl.NumberFormat.formatToParts` API,
 the currency is localized and returned as a single integer part.

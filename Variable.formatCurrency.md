@@ -4,10 +4,10 @@
 
 > `const` **formatCurrency**: (`value`, ...`args`) => `string`
 
-Defined in: [lib/number-format/index.ts:82](https://github.com/sumup-oss/intl-js/blob/182c1bff0d61188d13c8aef23950eacabf4fd552/src/lib/number-format/index.ts#L82)
+Defined in: [lib/number-format/index.ts:96](https://github.com/sumup-oss/intl-js/blob/54da1ee79c32484360268503fb962140c9eb1e9c/src/lib/number-format/index.ts#L96)
 
-Formats a number in the country's official currency
-with support for various [notations](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/NumberFormat#Using_notation).
+Formats a number as currency with support for various
+[notations](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/NumberFormat#Using_notation).
 
 ## Parameters
 
@@ -25,12 +25,15 @@ with support for various [notations](https://developer.mozilla.org/en-US/docs/We
 ```ts
 import { formatCurrency } from '@sumup-oss/intl';
 
-formatCurrency(12345.67, 'de-DE'); // '12.345,67 €'
+formatCurrency(12345.67, 'de-DE', 'EUR'); // '12.345,67 €'
 formatCurrency(89, 'ja-JP', 'JPY'); // '￥89'
-formatCurrency(16, 'en-GB', null, { currencyDisplay: 'name' }); // '16.00 British pounds'
+formatCurrency(16, 'en-GB', 'GBP', { currencyDisplay: 'name' }); // '16.00 British pounds'
 ```
 
 ## Remarks
+
+When `currency` is omitted, it is inferred from the locale's region. This behavior
+is deprecated — always pass an explicit currency code.
 
 In runtimes that don't support the `Intl.NumberFormat` API, the currency is
 formatted using the `Number.toLocaleString` API.

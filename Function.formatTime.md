@@ -4,18 +4,18 @@
 
 > **formatTime**(`date`, `locales?`, `timeStyle?`): `string`
 
-Defined in: [lib/date-time-format/index.ts:123](https://github.com/sumup-oss/intl-js/blob/182c1bff0d61188d13c8aef23950eacabf4fd552/src/lib/date-time-format/index.ts#L123)
+Defined in: [lib/date-time-format/index.ts:139](https://github.com/sumup-oss/intl-js/blob/54da1ee79c32484360268503fb962140c9eb1e9c/src/lib/date-time-format/index.ts#L139)
 
 Formats a time with support for various
 [time styles](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/DateTimeFormat/DateTimeFormat#datestyle).
 
 ## Parameters
 
-| Parameter | Type | Default value |
-| ------ | ------ | ------ |
-| `date` | `FormattableTime` | `undefined` |
-| `locales?` | `string` \| `string`[] | `undefined` |
-| `timeStyle?` | `"full"` \| `"long"` \| `"medium"` \| `"short"` \| `undefined` | `'short'` |
+| Parameter | Type | Default value | Description |
+| ------ | ------ | ------ | ------ |
+| `date` | `FormattableTime` | `undefined` | - |
+| `locales?` | `string` \| `string`[] | `undefined` | Formatting locale. Omitting this is deprecated and will become required in a future major version. When omitted, formatting uses the runtime default (browser or server locale), which may not match your user. |
+| `timeStyle?` | `"full"` \| `"long"` \| `"medium"` \| `"short"` \| `undefined` | `'short'` | - |
 
 ## Returns
 
