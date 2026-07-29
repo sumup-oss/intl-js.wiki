@@ -4,7 +4,7 @@
 
 > `const` **isRelativeTimeFormatSupported**: `boolean`
 
-Defined in: [lib/relative-time-format/intl.ts:23](https://github.com/sumup-oss/intl-js/blob/ecad5db94b1573c57126c44ddde7a2cf71be8094/src/lib/relative-time-format/intl.ts#L23)
+Defined in: [lib/relative-time-format/intl.ts:23](https://github.com/sumup-oss/intl-js/blob/7db2189aef5bb0451d30b5f78ecf32ef930c377c/src/lib/relative-time-format/intl.ts#L23)
 
 Whether the `Intl` and `Intl.RelativeTimeFormat` APIs
 are supported by the runtime.
