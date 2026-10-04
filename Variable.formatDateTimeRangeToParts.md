@@ -4,7 +4,7 @@
 
 > `const` **formatDateTimeRangeToParts**: (`startDate`, `endDate`, `locales?`, `options?`) => (`DateTimeFormatPart` \| \{ `type`: `"date"`; `value`: `string`; \})[]
 
-Defined in: [lib/date-time-format/index.ts:382](https://github.com/sumup-oss/intl-js/blob/f77cf81d5e8f01acda98f252b5e8a599df13e2ed/src/lib/date-time-format/index.ts#L382)
+Defined in: [lib/date-time-format/index.ts:382](https://github.com/sumup-oss/intl-js/blob/9a40dd36c96419410ca707b3d6512d15030ac166/src/lib/date-time-format/index.ts#L382)
 
 Formats a datetime range to parts with support for various
 [date](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/DateTimeFormat/DateTimeFormat#datestyle)
