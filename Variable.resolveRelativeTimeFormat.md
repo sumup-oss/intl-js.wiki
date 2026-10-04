@@ -4,7 +4,7 @@
 
 > `const` **resolveRelativeTimeFormat**: (`locales?`, `options?`) => `ResolvedRelativeTimeFormatOptions` \| `null`
 
-Defined in: [lib/relative-time-format/index.ts:190](https://github.com/sumup-oss/intl-js/blob/9a40dd36c96419410ca707b3d6512d15030ac166/src/lib/relative-time-format/index.ts#L190)
+Defined in: [lib/relative-time-format/index.ts:190](https://github.com/sumup-oss/intl-js/blob/2ffb739c5b131db7279a70746895c50cde6cd9ac/src/lib/relative-time-format/index.ts#L190)
 
 Resolves the locale and collation options that are used to format a relative time.
 
