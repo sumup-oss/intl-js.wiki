@@ -4,7 +4,7 @@
 
 > `const` **CURRENCIES**: `object`
 
-Defined in: [data/currencies.ts:25](https://github.com/sumup-oss/intl-js/blob/2ffb739c5b131db7279a70746895c50cde6cd9ac/src/data/currencies.ts#L25)
+Defined in: [data/currencies.ts:25](https://github.com/sumup-oss/intl-js/blob/38ccf31574f743e4ff19c5f4ae9159290fdaa379/src/data/currencies.ts#L25)
 
 ## Index Signature
 

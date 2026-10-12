@@ -4,7 +4,7 @@
 
 > `const` **resolveDateTimeFormat**: (`locales?`, `options?`) => `ResolvedDateTimeFormatOptions` \| `null`
 
-Defined in: [lib/date-time-format/index.ts:466](https://github.com/sumup-oss/intl-js/blob/2ffb739c5b131db7279a70746895c50cde6cd9ac/src/lib/date-time-format/index.ts#L466)
+Defined in: [lib/date-time-format/index.ts:466](https://github.com/sumup-oss/intl-js/blob/38ccf31574f743e4ff19c5f4ae9159290fdaa379/src/lib/date-time-format/index.ts#L466)
 
 Resolves the locale and collation options that are used to format a datetime.
 
