@@ -4,7 +4,7 @@
 
 > `const` **formatNumberToParts**: (`value`, ...`args`) => `NumberFormatPart`[]
 
-Defined in: [lib/number-format/index.ts:161](https://github.com/sumup-oss/intl-js/blob/cb0d5b577dd063112bd9ae01546d37f168865b23/src/lib/number-format/index.ts#L161)
+Defined in: [lib/number-format/index.ts:161](https://github.com/sumup-oss/intl-js/blob/9293119edaf82fd1b33bbb256d1902f90aa416d6/src/lib/number-format/index.ts#L161)
 
 Formats a number with support for various
 [styles, units](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/NumberFormat#Using_style_and_unit),
