@@ -4,7 +4,7 @@
 
 > `const` **resolveCurrencyFormat**: (...`args`) => `NumberFormat` \| `null`
 
-Defined in: [lib/number-format/index.ts:383](https://github.com/sumup-oss/intl-js/blob/b5a213885f7e5b50f61f9fd84916c7ef58b85273/src/lib/number-format/index.ts#L383)
+Defined in: [lib/number-format/index.ts:383](https://github.com/sumup-oss/intl-js/blob/cb0d5b577dd063112bd9ae01546d37f168865b23/src/lib/number-format/index.ts#L383)
 
 Resolves the locale and collation options that are used to format a currency
 value.
